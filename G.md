@@ -9,8 +9,8 @@ a section for in [the repository][0] and their associated article (if one exists
 | [Goby][2]               |            | [#31][10]   | [jrg94][11]      |
 | [Golo][3]               |            | [#219][9]   | [jrg94][11]      |
 | [Google Apps Script][4] | [Here][8]  |             | [ApCoder123][12] |
-| [Gravity][5]            |            |             |                  |
-| [Groovy][6]             |            |             |                  |
+| [Gravity][5]            |            |             | [jrg94][11]      |
+| [Groovy][6]             |            |             | [jrg94][11]      |
 
 [0]: https://github.com/jrg94/sample-programs/
 [1]: https://github.com/jrg94/sample-programs/tree/master/archive/g/go
