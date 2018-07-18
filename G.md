@@ -3,14 +3,14 @@
 This is a list of languages that start with the letter **G** and that we have
 a section for in [the repository][0] and their associated article (if one exists):
 
-| Language                | Article(s) | Issue(s)    | Contributors(s) |
-| ----------------------- | ---------- | ----------- | --------------- |
-| [Go][1]                 | [Here][7]  |             | [jrg94][11]     |
-| [Goby][2]               |            | [#31][10]   |                 |
-| [Golo][3]               |            | [#219][9]   |                 |
-| [Google Apps Script][4] | [Here][8]  |             |                 |
-| [Gravity][5]            |            |             |                 |
-| [Groovy][6]             |            |             |                 |
+| Language                | Article(s) | Issue(s)    | Contributors(s)  |
+| ----------------------- | ---------- | ----------- | ---------------- |
+| [Go][1]                 | [Here][7]  |             | [jrg94][11]      |
+| [Goby][2]               |            | [#31][10]   | [jrg94][11]      |
+| [Golo][3]               |            | [#219][9]   | [jrg94][11]      |
+| [Google Apps Script][4] | [Here][8]  |             | [ApCoder123][12] |
+| [Gravity][5]            |            |             |                  |
+| [Groovy][6]             |            |             |                  |
 
 [0]: https://github.com/jrg94/sample-programs/
 [1]: https://github.com/jrg94/sample-programs/tree/master/archive/g/go
@@ -24,3 +24,4 @@ a section for in [the repository][0] and their associated article (if one exists
 [9]: /jrg94/sample-programs/issues/219
 [10]: /jrg94/sample-programs/issues/31
 [11]: https://github.com/jrg94
+[12]: https://github.com/ApCoder123
