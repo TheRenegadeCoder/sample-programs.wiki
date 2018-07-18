@@ -13,8 +13,7 @@ to the repo.
 
 As an added note, [jrg][3] tries to write articles for all of the contributions,
 however, if you're interested in helping out on this front, let him know as
-he'll have to set you up with an author account on his site until it's moved to
-GitHub Pages.
+he'll have to set you up with an author account on his site.
 
 ## Wiki Layout
 
