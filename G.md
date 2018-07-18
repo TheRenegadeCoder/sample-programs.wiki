@@ -7,7 +7,7 @@ a section for in [the repository][0] and their associated article (if one exists
 | ----------------------- | ---------- | ----------- |
 | [Go][1]                 | [Here][7]  |             |
 | [Goby][2]               |            |             |
-| [Golo][3]               |            | [218][9]    |
+| [Golo][3]               |            | [#219][9]    |
 | [Google Apps Script][4] | [HW][8]    |             |
 | [Gravity][5]            |            |             |
 | [Groovy][6]             |            |             |
