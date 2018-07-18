@@ -3,16 +3,14 @@
 This is a list of languages that start with the letter **G** and that we have
 a section for in [the repository][0] and their associated article (if one exists):
 
-| Language                | Article(s) | Issue(s)    |
-| ----------------------- | ---------- | ----------- |
-| [Go][1]                 | [Here][7]  |             |
-| [Goby][2]               |            | [#31][10]   |
-| [Golo][3]               |            | [#219][9]   |
-| [Google Apps Script][4] | [Here][8]  |             |
-| [Gravity][5]            |            |             |
-| [Groovy][6]             |            |             |
-
-_Article(s) Legend: HW = Hello World; RS = Reverse a String; GOL = Game of Life_
+| Language                | Article(s) | Issue(s)    | Contributors(s) |
+| ----------------------- | ---------- | ----------- | --------------- |
+| [Go][1]                 | [Here][7]  |             | [jrg94][11]     |
+| [Goby][2]               |            | [#31][10]   |                 |
+| [Golo][3]               |            | [#219][9]   |                 |
+| [Google Apps Script][4] | [Here][8]  |             |                 |
+| [Gravity][5]            |            |             |                 |
+| [Groovy][6]             |            |             |                 |
 
 [0]: https://github.com/jrg94/sample-programs/
 [1]: https://github.com/jrg94/sample-programs/tree/master/archive/g/go
@@ -25,3 +23,4 @@ _Article(s) Legend: HW = Hello World; RS = Reverse a String; GOL = Game of Life_
 [8]: https://therenegadecoder.com/tag/google-apps-script/
 [9]: /jrg94/sample-programs/issues/219
 [10]: /jrg94/sample-programs/issues/31
+[11]: https://github.com/jrg94
