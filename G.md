@@ -6,7 +6,7 @@ a section for in [the repository][0] and their associated article (if one exists
 | Language                | Article(s) | Issue(s)    |
 | ----------------------- | ---------- | ----------- |
 | [Go][1]                 | [Here][7]  |             |
-| [Goby][2]               |            |             |
+| [Goby][2]               |            | [#31][10]   |
 | [Golo][3]               |            | [#219][9]   |
 | [Google Apps Script][4] | [Here][8]  |             |
 | [Gravity][5]            |            |             |
@@ -24,3 +24,4 @@ _Article(s) Legend: HW = Hello World; RS = Reverse a String; GOL = Game of Life_
 [7]: https://therenegadecoder.com/tag/go/
 [8]: https://therenegadecoder.com/tag/google-apps-script/
 [9]: /jrg94/sample-programs/issues/219
+[10]: /jrg94/sample-programs/issues/31
