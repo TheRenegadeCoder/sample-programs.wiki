@@ -3,11 +3,11 @@
 This is a list of languages that start with the letter **G** and that we have
 a section for in [the repository][0] and their associated article (if one exists):
 
-| Language                | Article(s) | Issues      |
+| Language                | Article(s) | Issue(s)    |
 | ----------------------- | ---------- | ----------- |
 | [Go][1]                 | [Here][7]  |             |
 | [Goby][2]               |            |             |
-| [Golo][3]               |            | [#219][9]    |
+| [Golo][3]               |            | [#219][9]   |
 | [Google Apps Script][4] | [HW][8]    |             |
 | [Gravity][5]            |            |             |
 | [Groovy][6]             |            |             |
