@@ -1,8 +1,6 @@
-# G - M
-
-- [G](./G.md)
-- [H](./H.md)
-- [J](./J.md)
-- [K](./K.md)
-- [L](./L.md)
-- [M](./M.md)
+- [G](/jrg94/sample-programs/wiki/G)
+- [H](/jrg94/sample-programs/wiki/H)
+- [J](/jrg94/sample-programs/wiki/J)
+- [K](/jrg94/sample-programs/wiki/K)
+- [L](/jrg94/sample-programs/wiki/L)
+- [M](/jrg94/sample-programs/wiki/M)

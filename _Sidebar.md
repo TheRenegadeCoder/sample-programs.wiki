@@ -1,7 +1,7 @@
-[Home](./Home.md)
+[Home](/jrg94/sample-programs/wiki/Home)
 
-[A-F](./A-F.md)
+[A → F](/jrg94/sample-programs/wiki/A-F)
 
-[G-M](./G-M.md)
+[G → M](/jrg94/sample-programs/wiki/G-M)
 
-[N-Z](./N-Z.md)
+[N → Z](/jrg94/sample-programs/wiki/N-Z)
