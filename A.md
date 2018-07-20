@@ -3,16 +3,20 @@
 This is a list of languages that start with the letter **A** and that we have
 a section for in [the repository][0] and their associated article (if one exists):
 
-| Language    | Repository | Article   |
-| ----------- | ---------- | --------- |
-| Ada         | [Here][1]  |           |
-| Agda        | [Here][2]  |           |
-| Algol68     | [Here][3]  | [Here][5] |
-| AppleScript | [Here][4]  |           |
+| Language         | Article(s) | Issue(s)  | Contributors(s) |
+| ---------------- | ---------- | --------- | --------------- |
+| [Ada][1]         |            | [#70][9]  |                 |
+| [Agda][2]        |            | [#121][7] |                 |
+| [Algol68][3]     | [Here][5]  | [#135][6] |                 |
+| [AppleScript][4] |            | [#88][8]  |                 |
 
 [0]: https://github.com/jrg94/sample-programs/
 [1]: https://github.com/jrg94/sample-programs/tree/master/archive/a/ada
 [2]: https://github.com/jrg94/sample-programs/tree/master/archive/a/agda
 [3]: https://github.com/jrg94/sample-programs/tree/master/archive/a/algol68
 [4]: https://github.com/jrg94/sample-programs/tree/master/archive/a/applescript
-[5]: https://therenegadecoder.com/code/hello-world-in-algol-68/
+[5]: https://therenegadecoder.com/tag/algol-68/
+[6]: https://github.com/jrg94/sample-programs/issues/135
+[7]: https://github.com/jrg94/sample-programs/issues/121
+[8]: https://github.com/jrg94/sample-programs/issues/88
+[9]: https://github.com/jrg94/sample-programs/issues/70
