@@ -12,8 +12,8 @@ To follow the recommended GitHub community standards, we have a
 to the repo.
 
 As an added note, [jrg][3] tries to write articles for all of the contributions,
-however, if you're interested in helping out on this front, let him know as
-he'll have to set you up with an author account on his site.
+however, if you're interested in helping out on this front, [create an account][5] 
+on The Renegade Coder and let him know, so you can get your privileges elevated.
 
 ## Wiki Layout
 
@@ -28,3 +28,4 @@ their section in the repo as well as their associated article (if one exists) on
 [2]: https://github.com/jrg94/sample-programs/blob/master/CONTRIBUTING.md
 [3]: https://github.com/jrg94/
 [4]: https://therenegadecoder.com
+[5]: https://therenegadecoder.com/membership-join/membership-registration/
