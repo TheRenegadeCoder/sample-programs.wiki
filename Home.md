@@ -1,5 +1,3 @@
-# Sample Programs in Every Language
-
 Welcome to the [Sample Programs in Every Language][0] repository's wiki! While
 the project itself started as a simple [100 Days of Code][1] challenge, it's
 become much more than that. Within the repository, you'll find a growing
