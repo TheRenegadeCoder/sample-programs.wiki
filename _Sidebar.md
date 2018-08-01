@@ -1,3 +1,3 @@
-[Home](/jrg94/sample-programs/wiki/Home)
+[Home](/jrg94/sample-programs/wiki/Sample-Programs-in-Every-Language)
 
-[A → Z](/jrg94/sample-programs/wiki/Alphabetized-Language-Catalog)
+[Alphabetical](/jrg94/sample-programs/wiki/Alphabetical-Language-Catalog)
