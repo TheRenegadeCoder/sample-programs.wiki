@@ -11,7 +11,6 @@ Language         | Article(s) | Issue(s)  | # of Snippets | Contributors(s)
 [AppleScript][4] |            | [#88][8]  | 1             |
 **Totals**       | 1          | 4         | 4             |
 
-***
 
 | [← Previous (W)][10] | [Next (B) →][11] |
 |:---------------------|-----------------:|
