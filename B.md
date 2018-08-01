@@ -1,5 +1,3 @@
-# Languages That Start w/ "B"
-
 The following table contains all the existing languages in the repository
 that start with the letter **B**:
 
