@@ -27,4 +27,4 @@ article (if one exists) on [The Renegade Coder][4].
 [3]: https://github.com/jrg94/
 [4]: https://therenegadecoder.com
 [5]: https://therenegadecoder.com/membership-join/membership-registration/
-[6]: https://github.com/jrg94/sample-programs/wiki/Alphabetized-Language-Catalog
+[6]: https://github.com/jrg94/sample-programs/wiki/Alphabetical-Language-Catalog
