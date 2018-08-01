@@ -18,10 +18,10 @@ on The Renegade Coder and let him know, so you can get your privileges elevated.
 ## Wiki Layout
 
 The wiki is set up similarly to the repo itself. On the right is the navigation
-bar with each letter of the alphabet. Each letter contains a page which itself
-has another list of all the languages which start with that letter and links to
-their section in the repo as well as their associated article (if one exists) on
-[The Renegade Coder][4].
+bar that contains a link to [a list of each letter of the alphabet][6]. Each letter 
+contains a page which itself has another list of all the languages which start with 
+that letter and links to their section in the repo as well as their associated 
+article (if one exists) on [The Renegade Coder][4].
 
 [0]: https://therenegadecoder.com/code/sample-programs-in-every-language/
 [1]: http://www.100daysofcode.com/
@@ -29,3 +29,4 @@ their section in the repo as well as their associated article (if one exists) on
 [3]: https://github.com/jrg94/
 [4]: https://therenegadecoder.com
 [5]: https://therenegadecoder.com/membership-join/membership-registration/
+[6]: https://github.com/jrg94/sample-programs/wiki/Alphabetized-Language-Catalog
