@@ -10,7 +10,7 @@ Language       | Article(s) | Issue(s)  | Contributors(s)
 [Befunge][3]   |            |           |                 
 [Brainfuck][4] |            | [#75][8]  |    
 
-[Previous (A)][9] | [Next (B)][10]
+[← Previous (A)][9] | [Next (C) →][10]
 :-----------------|---------------:             
 
 [0]: https://github.com/jrg94/sample-programs/
