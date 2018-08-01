@@ -12,8 +12,8 @@ a section for in [the repository][0] and their associated article (if one exists
 
 ***
 
-| [Previous Language][10] | [Next Language][11] |
-|:------------------------|--------------------:|
+| [← Previous (W)][10] | [Next (B) →][11] |
+|:---------------------|-----------------:|
 
 [0]: https://github.com/jrg94/sample-programs/
 [1]: https://github.com/jrg94/sample-programs/tree/master/archive/a/ada
