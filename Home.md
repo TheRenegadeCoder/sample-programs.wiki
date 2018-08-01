@@ -15,12 +15,11 @@ on The Renegade Coder and let him know, so you can get your privileges elevated.
 
 ## Wiki Layout
 
-The wiki is set up similarly to the repo itself. On the right is the navigation
-bar which contains links to various language collections. For example, we have an
-alphabetical catalog which organizes each language by its first letter. Each letter 
-contains a page which itself has another list of all the languages which start with 
-that letter and links to their section in the repo as well as their associated 
-article (if one exists) on [The Renegade Coder][4].
+On the right is the navigation bar which contains links to various language 
+collections. For example, we have an alphabetical catalog which organizes each 
+language by its first letter. Each letter contains a page which itself has another 
+list of all the languages which start with that letter and links to their section 
+in the repo as well as their associated article (if one exists) on [The Renegade Coder][4].
 
 [0]: https://therenegadecoder.com/code/sample-programs-in-every-language/
 [1]: http://www.100daysofcode.com/
