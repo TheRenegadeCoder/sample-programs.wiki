@@ -1,1 +1,1 @@
-MIT Licensed
+MIT Licensed by [The Renegade Coder](https://therenegadecoder.com)
