@@ -11,7 +11,7 @@ that start with the letter **E**:
 | [EmojiCode][4] |            | [#134][9] |                 |
 | [Eve][5]       |            | [#99][10] |                 |
 
-[Previous (D)][11] | [Next (F)][12]
+[← Previous (D)][11] | [Next (F) →][12]
 :-----------------|---------------:   
 
 [0]: https://github.com/jrg94/sample-programs/

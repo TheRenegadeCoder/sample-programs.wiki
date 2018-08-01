@@ -8,7 +8,7 @@ that start with the letter **D**:
 | [D][1]    | [Here][3]  |          |                 |
 | [Dart][2] | [Here][4]  |          |                 |
 
-[Previous (C)][5] | [Next (E)][6]
+[← Previous (C)][5] | [Next (E) →][6]
 :-----------------|---------------:   
 
 [0]: https://github.com/jrg94/sample-programs/

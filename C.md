@@ -14,7 +14,7 @@ that start with the letter **C**:
 | [COBOL][7]   |            |           |                 |
 | [Crystal][8] | [Here][10] |           |                 |
 
-[Previous (B)][13] | [Next (D)][14]
+[← Previous (B)][13] | [Next (D) →][14]
 :-----------------|---------------:   
 
 [0]: https://github.com/jrg94/sample-programs/
