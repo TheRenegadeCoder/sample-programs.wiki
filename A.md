@@ -10,6 +10,11 @@ a section for in [the repository][0] and their associated article (if one exists
 | [Algol68][3]     | [Here][5]  | [#135][6] |                 |
 | [AppleScript][4] |            | [#88][8]  |                 |
 
+***
+
+| [Previous Language][10] | [Next Language][11] |
+|:------------------------|--------------------:|
+
 [0]: https://github.com/jrg94/sample-programs/
 [1]: https://github.com/jrg94/sample-programs/tree/master/archive/a/ada
 [2]: https://github.com/jrg94/sample-programs/tree/master/archive/a/agda
@@ -20,3 +25,5 @@ a section for in [the repository][0] and their associated article (if one exists
 [7]: https://github.com/jrg94/sample-programs/issues/121
 [8]: https://github.com/jrg94/sample-programs/issues/88
 [9]: https://github.com/jrg94/sample-programs/issues/70
+[10]: https://github.com/jrg94/sample-programs/wiki/W
+[11]: https://github.com/jrg94/sample-programs/wiki/B
