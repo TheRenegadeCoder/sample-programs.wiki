@@ -6,10 +6,10 @@ that start with the letter **A**:
 Language         | Article(s) | Issue(s)  | # of Snippets | Contributors(s) 
 ---------------- | ---------- | --------- | ------------- | --------------- 
 [Ada][1]         |            | [#70][9]  | 1             | [jrg94][12]                
-[Agda][2]        |            | [#121][7] | 1             |             
-[Algol68][3]     | [Here][5]  | [#135][6] | 1             |
-[AppleScript][4] |            | [#88][8]  | 1             |
-**Totals**       | 1          | 4         | 4             |
+[Agda][2]        |            | [#121][7] | 1             | [jrg94][12]            
+[Algol68][3]     | [Here][5]  | [#135][6] | 1             | [trevershick][13]
+[AppleScript][4] |            | [#88][8]  | 1             | [jrg94][12]
+**Totals**       | 1          | 4         | 4             | 2
 
 
 | [← Previous (W)][10] | [Next (B) →][11] |
@@ -28,3 +28,4 @@ Language         | Article(s) | Issue(s)  | # of Snippets | Contributors(s)
 [10]: https://github.com/jrg94/sample-programs/wiki/W
 [11]: https://github.com/jrg94/sample-programs/wiki/B
 [12]: https://github.com/jrg94
+[13]: https://github.com/trevershick
