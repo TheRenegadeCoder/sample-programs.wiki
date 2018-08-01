@@ -1,7 +1,7 @@
 # Languages That Start w/ "C"
 
-This is a list of languages that start with the letter **C** and that we have
-a section for in [the repository][0] and their associated article (if one exists):
+The following table contains all the existing languages in the repository
+that start with the letter **C**:
 
 | Language     | Article(s) | Issue(s)  | Contributors(s) |
 | ------------ | ---------- | --------- | --------------- |
@@ -13,6 +13,9 @@ a section for in [the repository][0] and their associated article (if one exists
 | [Clipper][6] |            |           |                 |
 | [COBOL][7]   |            |           |                 |
 | [Crystal][8] | [Here][10] |           |                 |
+
+[Previous (B)][13] | [Next (D)][14]
+:-----------------|---------------:   
 
 [0]: https://github.com/jrg94/sample-programs/
 [1]: https://github.com/jrg94/sample-programs/tree/master/archive/c/c-plus-plus
@@ -27,3 +30,5 @@ a section for in [the repository][0] and their associated article (if one exists
 [10]: https://therenegadecoder.com/tag/crystal/
 [11]: https://therenegadecoder.com/tag/c-star/
 [12]: https://github.com/jrg94/sample-programs/issues/80
+[13]: https://github.com/jrg94/sample-programs/wiki/B
+[14]: https://github.com/jrg94/sample-programs/wiki/D
