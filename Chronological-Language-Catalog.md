@@ -1,1 +1,6 @@
-A work in progress
+Year | # of Languages
+-----|---------------
+1957 | 
+1970 |
+1972 |
+2018 |
