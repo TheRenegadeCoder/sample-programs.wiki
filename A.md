@@ -3,12 +3,12 @@
 This is a list of languages that start with the letter **A** and that we have
 a section for in [the repository][0] and their associated article (if one exists):
 
-| Language         | Article(s) | Issue(s)  | Contributors(s) |
-| ---------------- | ---------- | --------- | --------------- |
-| [Ada][1]         |            | [#70][9]  |                 |
-| [Agda][2]        |            | [#121][7] |                 |
-| [Algol68][3]     | [Here][5]  | [#135][6] |                 |
-| [AppleScript][4] |            | [#88][8]  |                 |
+ Language         | Article(s) | Issue(s)  | # of Snippets | Contributors(s) 
+ ---------------- | ---------- | --------- | ------------- | --------------- 
+ [Ada][1]         |            | [#70][9]  | 1             |                 
+ [Agda][2]        |            | [#121][7] | 1             |             
+ [Algol68][3]     | [Here][5]  | [#135][6] | 1             |
+ [AppleScript][4] |            | [#88][8]  | 1             |
 
 ***
 
