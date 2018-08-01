@@ -1,1 +1,1 @@
-MIT Licensed since 2018
+MIT Licensed
