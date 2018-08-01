@@ -1,7 +1,7 @@
 # Languages That Start w/ "B"
 
-This is a list of languages that start with the letter **B** and that we have
-a section for in [the repository][0] and their associated article (if one exists):
+The following table contains all the existing languages in the repository
+that start with the letter **B**:
 
 Language       | Article(s) | Issue(s)  | Contributors(s)
 -------------- | ---------- | --------- | ---------------
