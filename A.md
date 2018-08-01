@@ -5,7 +5,7 @@ a section for in [the repository][0] and their associated article (if one exists
 
 Language         | Article(s) | Issue(s)  | # of Snippets | Contributors(s) 
 ---------------- | ---------- | --------- | ------------- | --------------- 
-[Ada][1]         |            | [#70][9]  | 1             |                 
+[Ada][1]         |            | [#70][9]  | 1             | [jrg94][12]                
 [Agda][2]        |            | [#121][7] | 1             |             
 [Algol68][3]     | [Here][5]  | [#135][6] | 1             |
 [AppleScript][4] |            | [#88][8]  | 1             |
@@ -28,3 +28,4 @@ Language         | Article(s) | Issue(s)  | # of Snippets | Contributors(s)
 [9]: https://github.com/jrg94/sample-programs/issues/70
 [10]: https://github.com/jrg94/sample-programs/wiki/W
 [11]: https://github.com/jrg94/sample-programs/wiki/B
+[12]: https://github.com/jrg94
