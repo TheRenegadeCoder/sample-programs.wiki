@@ -1,4 +1,4 @@
-# Languages A through F
+# Languages A through Z
 
 - [A](/jrg94/sample-programs/wiki/A)
 - [B](/jrg94/sample-programs/wiki/B)
