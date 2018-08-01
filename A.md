@@ -9,7 +9,7 @@ Language         | Article(s) | Issue(s)  | # of Snippets | Contributors(s)
 [Agda][2]        |            | [#121][7] | 1             |             
 [Algol68][3]     | [Here][5]  | [#135][6] | 1             |
 [AppleScript][4] |            | [#88][8]  | 1             |
-**Totals**       |            |           | 4             |
+**Totals**       | 1          | 4         | 4             |
 
 ***
 
