@@ -1,6 +1,6 @@
 [Home](/jrg94/sample-programs/wiki/Home)
 
-[A → F](/jrg94/sample-programs/wiki/A-F)
+[A → Z](/jrg94/sample-programs/wiki/A-Z)
 
 [G → M](/jrg94/sample-programs/wiki/G-M)
 
