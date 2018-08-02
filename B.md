@@ -1,24 +1,12 @@
-The following table contains all the existing languages in the repository
-that start with the letter **B**:
+The following table contains all the existing languages 
+                    in the repository that start with the letter B:
 
-Language       | Article(s) | Issue(s)  | Contributors(s)
--------------- | ---------- | --------- | ---------------
-[Ballerina][1] |            | [#233][6] |                 
-[Bash][2]      | [Here][5]  | [#159][7] |                 
-[Befunge][3]   |            |           |                 
-[Brainfuck][4] |            | [#75][8]  |    
+Language | Article(s) | Issue(s) | # of Snippets
+----- | ----- | ----- | -----
+[Ballerina](/jrg94/sample-programs/tree/master/archive/b/ballerina) |  | [Here](/jrg94/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+ballerina) | 1
+[Bash](/jrg94/sample-programs/tree/master/archive/b/bash) | [Here](https://therenegadecoder.com/tag/bash) | [Here](/jrg94/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+bash) | 2
+[Befunge](/jrg94/sample-programs/tree/master/archive/b/befunge) |  | [Here](/jrg94/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+befunge) | 1
+[Brainfuck](/jrg94/sample-programs/tree/master/archive/b/brainfuck) |  | [Here](/jrg94/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+brainfuck) | 1
 
-[← Previous (A)][9] | [Next (C) →][10]
-:-----------------|---------------:             
-
-[0]: https://github.com/jrg94/sample-programs/
-[1]: https://github.com/jrg94/sample-programs/tree/master/archive/b/ballerina
-[2]: https://github.com/jrg94/sample-programs/tree/master/archive/b/bash
-[3]: https://github.com/jrg94/sample-programs/tree/master/archive/b/befunge
-[4]: https://github.com/jrg94/sample-programs/tree/master/archive/b/brainfuck
-[5]: https://therenegadecoder.com/tag/bash/
-[6]: https://github.com/jrg94/sample-programs/issues/233
-[7]: https://github.com/jrg94/sample-programs/issues/159
-[8]: https://github.com/jrg94/sample-programs/issues/75
-[9]: https://github.com/jrg94/sample-programs/wiki/A
-[10]: https://github.com/jrg94/sample-programs/wiki/C
+[Previous (A)](/jrg94/sample-programs/wiki/A) | [Next (C)](/jrg94/sample-programs/wiki/C)
+----- | -----

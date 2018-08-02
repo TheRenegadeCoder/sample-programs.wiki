@@ -1,21 +1,12 @@
-# Languages That Start w/ "O"
+The following table contains all the existing languages 
+                    in the repository that start with the letter O:
 
-This is a list of languages that start with the letter **O** and that we have
-a section for in [the repository][0] and their associated article (if one exists):
+Language | Article(s) | Issue(s) | # of Snippets
+----- | ----- | ----- | -----
+[Objective-c](/jrg94/sample-programs/tree/master/archive/o/objective-c) | [Here](https://therenegadecoder.com/tag/objective-c) | [Here](/jrg94/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+objective+c) | 1
+[Odin](/jrg94/sample-programs/tree/master/archive/o/odin) |  | [Here](/jrg94/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+odin) | 1
+[Opa](/jrg94/sample-programs/tree/master/archive/o/opa) | [Here](https://therenegadecoder.com/tag/opa) | [Here](/jrg94/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+opa) | 1
+[Owl-lisp](/jrg94/sample-programs/tree/master/archive/o/owl-lisp) |  | [Here](/jrg94/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+owl+lisp) | 1
 
-| Language         | Article(s) | Issue(s)  | Contributors(s) |
-| ---------------- | ---------- | --------- | --------------- |
-| [Objective-C][1] | [Here][5]  |           |                 |
-| [Odin][2]        |            | [#236][6] |                 |
-| [Opa][3]         |            | [#281][7] |                 |
-| [Owl-Lisp][4]    |            | [#250][8] |                 |
-
-[0]: https://github.com/jrg94/sample-programs/
-[1]: https://github.com/jrg94/sample-programs/tree/master/archive/o/objective-c
-[2]: https://github.com/jrg94/sample-programs/tree/master/archive/o/odin
-[3]: https://github.com/jrg94/sample-programs/tree/master/archive/o/opa
-[4]: https://github.com/jrg94/sample-programs/tree/master/archive/o/owl-lisp
-[5]: https://therenegadecoder.com/tag/objective-c/
-[6]: https://github.com/jrg94/sample-programs/issues/236
-[7]: https://github.com/jrg94/sample-programs/issues/281
-[8]: https://github.com/jrg94/sample-programs/issues/250
+[Previous (N)](/jrg94/sample-programs/wiki/N) | [Next (P)](/jrg94/sample-programs/wiki/P)
+----- | -----

@@ -1,12 +1,9 @@
-# Languages That Start w/ "Q"
+The following table contains all the existing languages 
+                    in the repository that start with the letter Q:
 
-This is a list of languages that start with the letter **Q** and that we have
-a section for in [the repository][0] and their associated article (if one exists):
+Language | Article(s) | Issue(s) | # of Snippets
+----- | ----- | ----- | -----
+[Quack](/jrg94/sample-programs/tree/master/archive/q/quack) |  | [Here](/jrg94/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+quack) | 1
 
-| Language   | Article(s) | Issue(s)  | Contributors(s) |
-| ---------- | ---------- | --------- | --------------- |
-| [Quack][1] |            | [#238][2] |                 |
-
-[0]: https://github.com/jrg94/sample-programs/
-[1]: https://github.com/jrg94/sample-programs/tree/master/archive/q/quack
-[2]: https://github.com/jrg94/sample-programs/issues/238
+[Previous (P)](/jrg94/sample-programs/wiki/P) | [Next (R)](/jrg94/sample-programs/wiki/R)
+----- | -----

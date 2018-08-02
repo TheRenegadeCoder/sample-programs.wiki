@@ -1,31 +1,15 @@
-# Languages That Start w/ "R"
+The following table contains all the existing languages 
+                    in the repository that start with the letter R:
 
-This is a list of languages that start with the letter **R** and that we have
-a section for in [the repository][0] and their associated article (if one exists):
+Language | Article(s) | Issue(s) | # of Snippets
+----- | ----- | ----- | -----
+[R](/jrg94/sample-programs/tree/master/archive/r/r) |  | [Here](/jrg94/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+r) | 1
+[Racket](/jrg94/sample-programs/tree/master/archive/r/racket) | [Here](https://therenegadecoder.com/tag/racket) | [Here](/jrg94/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+racket) | 1
+[Red](/jrg94/sample-programs/tree/master/archive/r/red) | [Here](https://therenegadecoder.com/tag/red) | [Here](/jrg94/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+red) | 1
+[Rexx](/jrg94/sample-programs/tree/master/archive/r/rexx) |  | [Here](/jrg94/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+rexx) | 1
+[Ring](/jrg94/sample-programs/tree/master/archive/r/ring) |  | [Here](/jrg94/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+ring) | 1
+[Ruby](/jrg94/sample-programs/tree/master/archive/r/ruby) | [Here](https://therenegadecoder.com/tag/ruby) | [Here](/jrg94/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+ruby) | 1
+[Rust](/jrg94/sample-programs/tree/master/archive/r/rust) | [Here](https://therenegadecoder.com/tag/rust) | [Here](/jrg94/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+rust) | 2
 
-| Language    | Article(s) | Issue(s)   | Contributors(s) |
-| ----------- | ---------- | ---------- | --------------- |
-| [R][1]      |            | [#102][8]  |                 |
-| [Racket][2] | [Here][9]  |            |                 |
-| [Red][3]    | [Here][10] |            |                 |
-| [Rexx][4]   |            | [#32][11]  |                 |
-| [Ring][5]   |            | [#64][12]  |                 |
-| [Ruby][6]   | [Here][14] |            |                 |
-| [Rust][7]   | [Here][15] | [#261][13] |                 |
-
-[0]: https://github.com/jrg94/sample-programs/
-[1]: https://github.com/jrg94/sample-programs/tree/master/archive/r/r
-[2]: https://github.com/jrg94/sample-programs/tree/master/archive/r/racket
-[3]: https://github.com/jrg94/sample-programs/tree/master/archive/r/red
-[4]: https://github.com/jrg94/sample-programs/tree/master/archive/r/rexx
-[5]: https://github.com/jrg94/sample-programs/tree/master/archive/r/ring
-[6]: https://github.com/jrg94/sample-programs/tree/master/archive/r/ruby
-[7]: https://github.com/jrg94/sample-programs/tree/master/archive/r/rust
-[8]: https://github.com/jrg94/sample-programs/issues/102
-[9]: https://therenegadecoder.com/tag/racket/
-[10]: https://therenegadecoder.com/tag/red/
-[11]: https://github.com/jrg94/sample-programs/issues/32
-[12]: https://github.com/jrg94/sample-programs/issues/64
-[13]: https://github.com/jrg94/sample-programs/issues/261
-[14]: https://therenegadecoder.com/tag/ruby/
-[15]: https://therenegadecoder.com/tag/rust/
+[Previous (Q)](/jrg94/sample-programs/wiki/Q) | [Next (S)](/jrg94/sample-programs/wiki/S)
+----- | -----

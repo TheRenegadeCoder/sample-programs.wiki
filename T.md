@@ -1,15 +1,10 @@
-# Languages That Start w/ "T"
+The following table contains all the existing languages 
+                    in the repository that start with the letter T:
 
-This is a list of languages that start with the letter **T** and that we have
-a section for in [the repository][0] and their associated article (if one exists):
+Language | Article(s) | Issue(s) | # of Snippets
+----- | ----- | ----- | -----
+[Tcl](/jrg94/sample-programs/tree/master/archive/t/tcl) |  | [Here](/jrg94/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+tcl) | 1
+[Typescript](/jrg94/sample-programs/tree/master/archive/t/typescript) |  | [Here](/jrg94/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+typescript) | 1
 
-| Language        | Article(s) | Issue(s)  | Contributors(s) |
-| --------------- | ---------- | --------- | --------------- |
-| [TCL][1]        |            | [#34][4]  |                 |
-| [Typescript][2] |            | [#245][3] |                 |
-
-[0]: https://github.com/jrg94/sample-programs/
-[1]: https://github.com/jrg94/sample-programs/tree/master/archive/t/tcl
-[2]: https://github.com/jrg94/sample-programs/tree/master/archive/t/typescript
-[3]: https://github.com/jrg94/sample-programs/issues/245
-[4]: https://github.com/jrg94/sample-programs/issues/34
+[Previous (S)](/jrg94/sample-programs/wiki/S) | [Next (V)](/jrg94/sample-programs/wiki/V)
+----- | -----

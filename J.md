@@ -1,22 +1,11 @@
-# Languages That Start w/ "J"
+The following table contains all the existing languages 
+                    in the repository that start with the letter J:
 
-This is a list of languages that start with the letter **J** and that we have
-a section for in [the repository][0] and their associated article (if one exists):
+Language | Article(s) | Issue(s) | # of Snippets
+----- | ----- | ----- | -----
+[Java](/jrg94/sample-programs/tree/master/archive/j/java) | [Here](https://therenegadecoder.com/tag/java) | [Here](/jrg94/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+java) | 3
+[Javascript](/jrg94/sample-programs/tree/master/archive/j/javascript) | [Here](https://therenegadecoder.com/tag/javascript) | [Here](/jrg94/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+javascript) | 3
+[Julia](/jrg94/sample-programs/tree/master/archive/j/julia) | [Here](https://therenegadecoder.com/tag/julia) | [Here](/jrg94/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+julia) | 1
 
-| Language        | Article(s) | Issue(s)                        | Contributors(s) |
-| --------------- | ---------- | ------------------------------- | --------------- |
-| [Java][1]       | [Here][4]  | [#108][7], [#222][8], [#269][9] |                 |
-| [JavaScript][2] | [Here][5]  | [#93][10]                       |                 |
-| [Julia][3]      | [Here][6]  |                                 |                 |
-
-[0]: https://github.com/jrg94/sample-programs/
-[1]: https://github.com/jrg94/sample-programs/tree/master/archive/j/java
-[2]: https://github.com/jrg94/sample-programs/tree/master/archive/j/javascript
-[3]: https://github.com/jrg94/sample-programs/tree/master/archive/j/julia
-[4]: https://therenegadecoder.com/tag/java/
-[5]: https://therenegadecoder.com/tag/javascript/
-[6]: https://therenegadecoder.com/tag/julia/
-[7]: https://github.com/jrg94/sample-programs/issues/108
-[8]: https://github.com/jrg94/sample-programs/issues/222
-[9]: https://github.com/jrg94/sample-programs/issues/269
-[10]: https://github.com/jrg94/sample-programs/issues/93
+[Previous (H)](/jrg94/sample-programs/wiki/H) | [Next (K)](/jrg94/sample-programs/wiki/K)
+----- | -----
