@@ -21,6 +21,17 @@ language by its first letter. Each letter contains a page which itself has anoth
 list of all the languages which start with that letter and links to their section 
 in the repo as well as their associated article (if one exists) on [The Renegade Coder][4].
 
+## Wiki Generation
+
+Keep in mind that major parts of this wiki are automatically generated. In other words,
+if you make a change to any of these pages, there's a chance the change will be overwritten
+the next time a pull request is merged. In other words, if you need to make a change, you
+should create an issue for the change. At that point, one of our collaborators can take care
+of it, or you can personally make yourself responsible for the issue.
+
+Here is the latest version of the [`wiki-generation.py`][7] script which we use
+to generate this wiki.
+
 [0]: https://therenegadecoder.com/code/sample-programs-in-every-language/
 [1]: http://www.100daysofcode.com/
 [2]: https://github.com/jrg94/sample-programs/blob/master/CONTRIBUTING.md
@@ -28,3 +39,4 @@ in the repo as well as their associated article (if one exists) on [The Renegade
 [4]: https://therenegadecoder.com
 [5]: https://therenegadecoder.com/membership-join/membership-registration/
 [6]: https://github.com/jrg94/sample-programs/wiki/Alphabetical-Language-Catalog
+[7]: https://github.com/jrg94/sample-programs/blob/master/tools/generate-wiki.py
