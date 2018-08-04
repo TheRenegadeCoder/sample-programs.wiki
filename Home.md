@@ -21,7 +21,7 @@ language by its first letter. Each letter contains a page which itself has anoth
 list of all the languages which start with that letter and links to their section 
 in the repo as well as their associated article (if one exists) on [The Renegade Coder][4].
 
-## Wiki Generation
+## Wiki Automation
 
 Keep in mind that major parts of this wiki are automatically generated. In other words,
 if you make a change to any of these pages, there's a chance the change will be overwritten
