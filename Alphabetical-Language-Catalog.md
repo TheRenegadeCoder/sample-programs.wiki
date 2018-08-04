@@ -14,11 +14,11 @@ Collection | # of Languages | # of Snippets
 [M](/jrg94/sample-programs/wiki/M) | 1 | 1
 [N](/jrg94/sample-programs/wiki/N) | 1 | 1
 [O](/jrg94/sample-programs/wiki/O) | 4 | 4
-[P](/jrg94/sample-programs/wiki/P) | 8 | 13
+[P](/jrg94/sample-programs/wiki/P) | 8 | 14
 [Q](/jrg94/sample-programs/wiki/Q) | 1 | 1
 [R](/jrg94/sample-programs/wiki/R) | 7 | 8
 [S](/jrg94/sample-programs/wiki/S) | 6 | 8
 [T](/jrg94/sample-programs/wiki/T) | 2 | 2
 [V](/jrg94/sample-programs/wiki/V) | 2 | 3
 [W](/jrg94/sample-programs/wiki/W) | 3 | 3
-**Totals** | 81 | 97
+**Totals** | 81 | 98
