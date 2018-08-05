@@ -18,7 +18,7 @@ Collection | # of Languages | # of Snippets
 [Q](/jrg94/sample-programs/wiki/Q) | 1 | 1
 [R](/jrg94/sample-programs/wiki/R) | 7 | 8
 [S](/jrg94/sample-programs/wiki/S) | 6 | 8
-[T](/jrg94/sample-programs/wiki/T) | 2 | 2
+[T](/jrg94/sample-programs/wiki/T) | 2 | 3
 [V](/jrg94/sample-programs/wiki/V) | 2 | 3
 [W](/jrg94/sample-programs/wiki/W) | 3 | 3
-**Totals** | 81 | 98
+**Totals** | 81 | 99
