@@ -10,7 +10,7 @@ Language | Article(s) | Issue(s) | # of Snippets
 [Pony](/jrg94/sample-programs/tree/master/archive/p/pony) |  | [Here](/jrg94/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+pony) | 1
 [Powershell](/jrg94/sample-programs/tree/master/archive/p/powershell) | [Here](https://therenegadecoder.com/tag/powershell) | [Here](/jrg94/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+powershell) | 3
 [Pyret](/jrg94/sample-programs/tree/master/archive/p/pyret) |  | [Here](/jrg94/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+pyret) | 1
-[Python](/jrg94/sample-programs/tree/master/archive/p/python) | [Here](https://therenegadecoder.com/tag/python) | [Here](/jrg94/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+python) | 4
+[Python](/jrg94/sample-programs/tree/master/archive/p/python) | [Here](https://therenegadecoder.com/tag/python) | [Here](/jrg94/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+python) | 5
 
 [Previous (O)](/jrg94/sample-programs/wiki/O) | [Next (Q)](/jrg94/sample-programs/wiki/Q)
 ----- | -----
