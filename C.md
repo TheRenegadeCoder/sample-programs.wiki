@@ -3,8 +3,8 @@ The following table contains all the existing languages
 
 Language | Article(s) | Issue(s) | # of Snippets
 ----- | ----- | ----- | -----
-[C-plus-plus](/jrg94/sample-programs/tree/master/archive/c/c-plus-plus) |  | [Here](/jrg94/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+c+plus+plus) | 1
-[C-sharp](/jrg94/sample-programs/tree/master/archive/c/c-sharp) |  | [Here](/jrg94/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+c+sharp) | 2
+[C-plus-plus](/jrg94/sample-programs/tree/master/archive/c/c-plus-plus) | [Here](https://therenegadecoder.com/tag/c-plus-plus) | [Here](/jrg94/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+c+plus+plus) | 1
+[C-sharp](/jrg94/sample-programs/tree/master/archive/c/c-sharp) | [Here](https://therenegadecoder.com/tag/c-sharp) | [Here](/jrg94/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+c+sharp) | 2
 [C-star](/jrg94/sample-programs/tree/master/archive/c/c-star) | [Here](https://therenegadecoder.com/tag/c-star) | [Here](/jrg94/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+c+star) | 1
 [C](/jrg94/sample-programs/tree/master/archive/c/c) | [Here](https://therenegadecoder.com/tag/c) | [Here](/jrg94/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+c) | 2
 [Carp](/jrg94/sample-programs/tree/master/archive/c/carp) |  | [Here](/jrg94/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+carp) | 1
