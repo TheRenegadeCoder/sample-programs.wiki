@@ -4,7 +4,7 @@ Collection | # of Languages | # of Snippets
 [B](/jrg94/sample-programs/wiki/B) | 4 | 5
 [C](/jrg94/sample-programs/wiki/C) | 8 | 10
 [D](/jrg94/sample-programs/wiki/D) | 2 | 2
-[E](/jrg94/sample-programs/wiki/E) | 5 | 5
+[E](/jrg94/sample-programs/wiki/E) | 6 | 6
 [F](/jrg94/sample-programs/wiki/F) | 6 | 6
 [G](/jrg94/sample-programs/wiki/G) | 6 | 6
 [H](/jrg94/sample-programs/wiki/H) | 2 | 2
@@ -21,4 +21,4 @@ Collection | # of Languages | # of Snippets
 [T](/jrg94/sample-programs/wiki/T) | 2 | 3
 [V](/jrg94/sample-programs/wiki/V) | 2 | 3
 [W](/jrg94/sample-programs/wiki/W) | 3 | 3
-**Totals** | 81 | 100
+**Totals** | 82 | 101
