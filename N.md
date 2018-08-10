@@ -3,7 +3,7 @@ The following table contains all the existing languages
 
 Language | Article(s) | Issue(s) | # of Snippets
 ----- | ----- | ----- | -----
-[Nim](/jrg94/sample-programs/tree/master/archive/n/nim) |  | [Here](/jrg94/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+nim) | 1
+[Nim](/TheRenegadeCoder/sample-programs/tree/master/archive/n/nim) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+nim) | 1
 
-[Previous (M)](/jrg94/sample-programs/wiki/M) | [Next (O)](/jrg94/sample-programs/wiki/O)
+[Previous (M)](/TheRenegadeCoder/sample-programs/wiki/M) | [Next (O)](/TheRenegadeCoder/sample-programs/wiki/O)
 ----- | -----
