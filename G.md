@@ -1,4 +1,4 @@
-The following table contains all the existing languages 
+The following table contains all the existing languages
                     in the repository that start with the letter G:
 
 Language | Article(s) | Issue(s) | # of Snippets
