@@ -11,6 +11,7 @@ Language | Article(s) | Issue(s) | # of Snippets
 [Clipper](/TheRenegadeCoder/sample-programs/tree/master/archive/c/clipper) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+clipper) | 1
 [Cobol](/TheRenegadeCoder/sample-programs/tree/master/archive/c/cobol) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+cobol) | 1
 [Crystal](/TheRenegadeCoder/sample-programs/tree/master/archive/c/crystal) | [Here](https://therenegadecoder.com/tag/crystal) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+crystal) | 1
+**Totals** |  |  | 10
 
 [Previous (B)](/TheRenegadeCoder/sample-programs/wiki/B) | [Next (D)](/TheRenegadeCoder/sample-programs/wiki/D)
 ----- | -----

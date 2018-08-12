@@ -7,6 +7,7 @@ Language | Article(s) | Issue(s) | # of Snippets
 [Lisp](/TheRenegadeCoder/sample-programs/tree/master/archive/l/lisp) | [Here](https://therenegadecoder.com/tag/lisp) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+lisp) | 1
 [Lolcode](/TheRenegadeCoder/sample-programs/tree/master/archive/l/lolcode) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+lolcode) | 1
 [Lua](/TheRenegadeCoder/sample-programs/tree/master/archive/l/lua) | [Here](https://therenegadecoder.com/tag/lua) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+lua) | 1
+**Totals** |  |  | 4
 
 [Previous (K)](/TheRenegadeCoder/sample-programs/wiki/K) | [Next (M)](/TheRenegadeCoder/sample-programs/wiki/M)
 ----- | -----

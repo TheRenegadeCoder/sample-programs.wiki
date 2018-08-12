@@ -9,6 +9,7 @@ Language | Article(s) | Issue(s) | # of Snippets
 [Emojicode](/TheRenegadeCoder/sample-programs/tree/master/archive/e/emojicode) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+emojicode) | 1
 [Erlang](/TheRenegadeCoder/sample-programs/tree/master/archive/e/erlang) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+erlang) | 1
 [Eve](/TheRenegadeCoder/sample-programs/tree/master/archive/e/eve) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+eve) | 1
+**Totals** |  |  | 6
 
 [Previous (D)](/TheRenegadeCoder/sample-programs/wiki/D) | [Next (F)](/TheRenegadeCoder/sample-programs/wiki/F)
 ----- | -----
