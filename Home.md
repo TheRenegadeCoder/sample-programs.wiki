@@ -29,8 +29,8 @@ the next time a pull request is merged. In other words, if you need to make a ch
 should create an issue for the change. At that point, one of our collaborators can take care
 of it, or you can personally make yourself responsible for the issue.
 
-Here is the latest version of the [`wiki-generation.py`][7] script which we use
-to generate this wiki.
+If you're interested in checking out how the wiki generation works, head over to the 
+[Sample Programs Wiki Generator][7] repo.
 
 [0]: https://therenegadecoder.com/code/sample-programs-in-every-language/
 [1]: http://www.100daysofcode.com/
@@ -39,4 +39,4 @@ to generate this wiki.
 [4]: https://therenegadecoder.com
 [5]: https://therenegadecoder.com/membership-join/membership-registration/
 [6]: https://github.com/jrg94/sample-programs/wiki/Alphabetical-Language-Catalog
-[7]: https://github.com/jrg94/sample-programs/blob/master/tools/generate-wiki.py
+[7]: https://github.com/TheRenegadeCoder/sample-programs-wiki-generator
