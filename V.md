@@ -4,9 +4,9 @@ The following table contains all the existing languages
 Language | Article(s) | Issue(s) | # of Snippets
 ----- | ----- | ----- | -----
 [Verilog](/TheRenegadeCoder/sample-programs/tree/master/archive/v/verilog) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+verilog) | 1
-[Vimscript](/TheRenegadeCoder/sample-programs/tree/master/archive/v/vimscript) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+vimscript) | 1
+[Vimscript](/TheRenegadeCoder/sample-programs/tree/master/archive/v/vimscript) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+vimscript) | 2
 [Visual-basic](/TheRenegadeCoder/sample-programs/tree/master/archive/v/visual-basic) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+visual+basic) | 2
-**Totals** |  |  | 4
+**Totals** |  |  | 5
 
 [Previous (T)](/TheRenegadeCoder/sample-programs/wiki/T) | [Next (W)](/TheRenegadeCoder/sample-programs/wiki/W)
 ----- | -----
