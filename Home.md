@@ -37,6 +37,6 @@ If you're interested in checking out how the wiki generation works, head over to
 [2]: https://github.com/jrg94/sample-programs/blob/master/CONTRIBUTING.md
 [3]: https://github.com/jrg94/
 [4]: https://therenegadecoder.com
-[5]: https://therenegadecoder.com/membership-join/membership-registration/
+[5]: https://therenegadecoder.com/members/registration/
 [6]: https://github.com/jrg94/sample-programs/wiki/Alphabetical-Language-Catalog
 [7]: https://github.com/TheRenegadeCoder/sample-programs-wiki-generator
