@@ -4,9 +4,9 @@ The following table contains all the existing languages
 Language | Article(s) | Issue(s) | # of Snippets
 ----- | ----- | ----- | -----
 [Tcl](/TheRenegadeCoder/sample-programs/tree/master/archive/t/tcl) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+tcl) | 1
-[Tex](/TheRenegadeCoder/sample-programs/tree/master/archive/t/tex) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+tex) | 1
+[Tex](/TheRenegadeCoder/sample-programs/tree/master/archive/t/tex) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+tex) | 2
 [Typescript](/TheRenegadeCoder/sample-programs/tree/master/archive/t/typescript) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+typescript) | 2
-**Totals** |  |  | 4
+**Totals** |  |  | 5
 
 [Previous (S)](/TheRenegadeCoder/sample-programs/wiki/S) | [Next (V)](/TheRenegadeCoder/sample-programs/wiki/V)
 ----- | -----
