@@ -10,8 +10,8 @@ Language | Article(s) | Issue(s) | # of Snippets
 [Pony](/TheRenegadeCoder/sample-programs/tree/master/archive/p/pony) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+pony) | 1
 [Powershell](/TheRenegadeCoder/sample-programs/tree/master/archive/p/powershell) | [Here](https://therenegadecoder.com/tag/powershell) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+powershell) | 3
 [Pyret](/TheRenegadeCoder/sample-programs/tree/master/archive/p/pyret) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+pyret) | 1
-[Python](/TheRenegadeCoder/sample-programs/tree/master/archive/p/python) | [Here](https://therenegadecoder.com/tag/python) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+python) | 5
-**Totals** |  |  | 17
+[Python](/TheRenegadeCoder/sample-programs/tree/master/archive/p/python) | [Here](https://therenegadecoder.com/tag/python) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+python) | 6
+**Totals** |  |  | 18
 
 [Previous (O)](/TheRenegadeCoder/sample-programs/wiki/O) | [Next (Q)](/TheRenegadeCoder/sample-programs/wiki/Q)
 ----- | -----
