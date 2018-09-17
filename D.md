@@ -3,9 +3,9 @@ The following table contains all the existing languages
 
 Language | Article(s) | Issue(s) | # of Snippets
 ----- | ----- | ----- | -----
-[D](/TheRenegadeCoder/sample-programs/tree/master/archive/d/d) | [Here](https://therenegadecoder.com/tag/d) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+d) | 1
+[D](/TheRenegadeCoder/sample-programs/tree/master/archive/d/d) | [Here](https://therenegadecoder.com/tag/d) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+d) | 2
 [Dart](/TheRenegadeCoder/sample-programs/tree/master/archive/d/dart) | [Here](https://therenegadecoder.com/tag/dart) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+dart) | 1
-**Totals** |  |  | 2
+**Totals** |  |  | 3
 
 [Previous (C)](/TheRenegadeCoder/sample-programs/wiki/C) | [Next (E)](/TheRenegadeCoder/sample-programs/wiki/E)
 ----- | -----
