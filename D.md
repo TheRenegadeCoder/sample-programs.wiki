@@ -5,7 +5,8 @@ Language | Article(s) | Issue(s) | # of Snippets
 ----- | ----- | ----- | -----
 [D](/TheRenegadeCoder/sample-programs/tree/master/archive/d/d) | [Here](https://therenegadecoder.com/tag/d) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+d) | 2
 [Dart](/TheRenegadeCoder/sample-programs/tree/master/archive/d/dart) | [Here](https://therenegadecoder.com/tag/dart) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+dart) | 2
-**Totals** |  |  | 4
+[Dg](/TheRenegadeCoder/sample-programs/tree/master/archive/d/dg) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+dg) | 1
+**Totals** |  |  | 5
 
 [Previous (C)](/TheRenegadeCoder/sample-programs/wiki/C) | [Next (E)](/TheRenegadeCoder/sample-programs/wiki/E)
 ----- | -----
