@@ -8,5 +8,5 @@ Language | Article(s) | Issue(s) | # of Snippets
 [Wyvern](/TheRenegadeCoder/sample-programs/tree/master/archive/w/wyvern) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+wyvern) | 1
 **Totals** |  |  | 3
 
-[Previous (V)](/TheRenegadeCoder/sample-programs/wiki/V) | [Next (A)](/TheRenegadeCoder/sample-programs/wiki/A)
+[Previous (O)](/TheRenegadeCoder/sample-programs/wiki/O) | [Next (M)](/TheRenegadeCoder/sample-programs/wiki/M)
 ----- | -----
