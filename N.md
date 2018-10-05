@@ -7,5 +7,5 @@ Language | Article(s) | Issue(s) | # of Snippets
 [Never](/TheRenegadeCoder/sample-programs/tree/master/archive/n/never) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+never) | 2
 **Totals** |  |  | 3
 
-[Previous (G)](/TheRenegadeCoder/sample-programs/wiki/G) | [Next (J)](/TheRenegadeCoder/sample-programs/wiki/J)
+[Previous (M)](/TheRenegadeCoder/sample-programs/wiki/M) | [Next (O)](/TheRenegadeCoder/sample-programs/wiki/O)
 ----- | -----

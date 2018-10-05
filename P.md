@@ -13,5 +13,5 @@ Language | Article(s) | Issue(s) | # of Snippets
 [Pyret](/TheRenegadeCoder/sample-programs/tree/master/archive/p/pyret) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+pyret) | 1
 **Totals** |  |  | 20
 
-[Previous (H)](/TheRenegadeCoder/sample-programs/wiki/H) | [Next (O)](/TheRenegadeCoder/sample-programs/wiki/O)
+[Previous (O)](/TheRenegadeCoder/sample-programs/wiki/O) | [Next (Q)](/TheRenegadeCoder/sample-programs/wiki/Q)
 ----- | -----

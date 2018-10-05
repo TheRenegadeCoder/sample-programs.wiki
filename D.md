@@ -9,5 +9,5 @@ Language | Article(s) | Issue(s) | # of Snippets
 [Dg](/TheRenegadeCoder/sample-programs/tree/master/archive/d/dg) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+dg) | 4
 **Totals** |  |  | 9
 
-[Previous (F)](/TheRenegadeCoder/sample-programs/wiki/F) | [Next (E)](/TheRenegadeCoder/sample-programs/wiki/E)
+[Previous (C)](/TheRenegadeCoder/sample-programs/wiki/C) | [Next (E)](/TheRenegadeCoder/sample-programs/wiki/E)
 ----- | -----

@@ -11,5 +11,5 @@ Language | Article(s) | Issue(s) | # of Snippets
 [Erlang](/TheRenegadeCoder/sample-programs/tree/master/archive/e/erlang) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+erlang) | 1
 **Totals** |  |  | 6
 
-[Previous (D)](/TheRenegadeCoder/sample-programs/wiki/D) | [Next (H)](/TheRenegadeCoder/sample-programs/wiki/H)
+[Previous (D)](/TheRenegadeCoder/sample-programs/wiki/D) | [Next (F)](/TheRenegadeCoder/sample-programs/wiki/F)
 ----- | -----

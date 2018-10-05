@@ -11,5 +11,5 @@ Language | Article(s) | Issue(s) | # of Snippets
 [Golo](/TheRenegadeCoder/sample-programs/tree/master/archive/g/golo) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+golo) | 1
 **Totals** |  |  | 8
 
-[Previous (M)](/TheRenegadeCoder/sample-programs/wiki/M) | [Next (N)](/TheRenegadeCoder/sample-programs/wiki/N)
+[Previous (F)](/TheRenegadeCoder/sample-programs/wiki/F) | [Next (H)](/TheRenegadeCoder/sample-programs/wiki/H)
 ----- | -----

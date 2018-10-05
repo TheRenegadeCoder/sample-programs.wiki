@@ -8,5 +8,5 @@ Language | Article(s) | Issue(s) | # of Snippets
 [Julia](/TheRenegadeCoder/sample-programs/tree/master/archive/j/julia) | [Here](https://therenegadecoder.com/tag/julia) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+julia) | 2
 **Totals** |  |  | 11
 
-[Previous (N)](/TheRenegadeCoder/sample-programs/wiki/N) | [Next (V)](/TheRenegadeCoder/sample-programs/wiki/V)
+[Previous (H)](/TheRenegadeCoder/sample-programs/wiki/H) | [Next (K)](/TheRenegadeCoder/sample-programs/wiki/K)
 ----- | -----

@@ -8,5 +8,5 @@ Language | Article(s) | Issue(s) | # of Snippets
 [Visual-basic](/TheRenegadeCoder/sample-programs/tree/master/archive/v/visual-basic) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+visual+basic) | 2
 **Totals** |  |  | 6
 
-[Previous (J)](/TheRenegadeCoder/sample-programs/wiki/J) | [Next (C)](/TheRenegadeCoder/sample-programs/wiki/C)
+[Previous (T)](/TheRenegadeCoder/sample-programs/wiki/T) | [Next (W)](/TheRenegadeCoder/sample-programs/wiki/W)
 ----- | -----

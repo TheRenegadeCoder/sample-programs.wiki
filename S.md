@@ -11,5 +11,5 @@ Language | Article(s) | Issue(s) | # of Snippets
 [Smalltalk](/TheRenegadeCoder/sample-programs/tree/master/archive/s/smalltalk) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+smalltalk) | 1
 **Totals** |  |  | 9
 
-[Previous (R)](/TheRenegadeCoder/sample-programs/wiki/R) | [Next (F)](/TheRenegadeCoder/sample-programs/wiki/F)
+[Previous (R)](/TheRenegadeCoder/sample-programs/wiki/R) | [Next (T)](/TheRenegadeCoder/sample-programs/wiki/T)
 ----- | -----

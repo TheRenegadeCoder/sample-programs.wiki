@@ -11,5 +11,5 @@ Language | Article(s) | Issue(s) | # of Snippets
 [Factor](/TheRenegadeCoder/sample-programs/tree/master/archive/f/factor) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+factor) | 1
 **Totals** |  |  | 7
 
-[Previous (S)](/TheRenegadeCoder/sample-programs/wiki/S) | [Next (D)](/TheRenegadeCoder/sample-programs/wiki/D)
+[Previous (E)](/TheRenegadeCoder/sample-programs/wiki/E) | [Next (G)](/TheRenegadeCoder/sample-programs/wiki/G)
 ----- | -----

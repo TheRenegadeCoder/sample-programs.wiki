@@ -10,5 +10,5 @@ Language | Article(s) | Issue(s) | # of Snippets
 [Odin](/TheRenegadeCoder/sample-programs/tree/master/archive/o/odin) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+odin) | 1
 **Totals** |  |  | 5
 
-[Previous (P)](/TheRenegadeCoder/sample-programs/wiki/P) | [Next (W)](/TheRenegadeCoder/sample-programs/wiki/W)
+[Previous (N)](/TheRenegadeCoder/sample-programs/wiki/N) | [Next (P)](/TheRenegadeCoder/sample-programs/wiki/P)
 ----- | -----

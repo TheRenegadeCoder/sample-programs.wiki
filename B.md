@@ -9,5 +9,5 @@ Language | Article(s) | Issue(s) | # of Snippets
 [Ballerina](/TheRenegadeCoder/sample-programs/tree/master/archive/b/ballerina) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+ballerina) | 1
 **Totals** |  |  | 9
 
-[Previous (Q)](/TheRenegadeCoder/sample-programs/wiki/Q) | [Next (K)](/TheRenegadeCoder/sample-programs/wiki/K)
+[Previous (A)](/TheRenegadeCoder/sample-programs/wiki/A) | [Next (C)](/TheRenegadeCoder/sample-programs/wiki/C)
 ----- | -----

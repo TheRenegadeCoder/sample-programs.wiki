@@ -8,5 +8,5 @@ Language | Article(s) | Issue(s) | # of Snippets
 [Typescript](/TheRenegadeCoder/sample-programs/tree/master/archive/t/typescript) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+typescript) | 3
 **Totals** |  |  | 6
 
-[Previous (L)](/TheRenegadeCoder/sample-programs/wiki/L) | [Next (R)](/TheRenegadeCoder/sample-programs/wiki/R)
+[Previous (S)](/TheRenegadeCoder/sample-programs/wiki/S) | [Next (V)](/TheRenegadeCoder/sample-programs/wiki/V)
 ----- | -----

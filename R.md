@@ -12,5 +12,5 @@ Language | Article(s) | Issue(s) | # of Snippets
 [Racket](/TheRenegadeCoder/sample-programs/tree/master/archive/r/racket) | [Here](https://therenegadecoder.com/tag/racket) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+racket) | 1
 **Totals** |  |  | 15
 
-[Previous (T)](/TheRenegadeCoder/sample-programs/wiki/T) | [Next (S)](/TheRenegadeCoder/sample-programs/wiki/S)
+[Previous (Q)](/TheRenegadeCoder/sample-programs/wiki/Q) | [Next (S)](/TheRenegadeCoder/sample-programs/wiki/S)
 ----- | -----
