@@ -4,7 +4,7 @@ The following table contains all the existing languages
 Language | Article(s) | Issue(s) | # of Snippets
 ----- | ----- | ----- | -----
 [Moonscript](/TheRenegadeCoder/sample-programs/tree/master/archive/m/moonscript) | [Here](https://therenegadecoder.com/tag/moonscript) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+moonscript) | 1
-[Matlab](/TheRenegadeCoder/sample-programs/tree/master/archive/m/matlab) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+matlab) | 1
+[Matlab](/TheRenegadeCoder/sample-programs/tree/master/archive/m/matlab) | [Here](https://therenegadecoder.com/tag/matlab) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+matlab) | 1
 **Totals** |  |  | 2
 
 [Previous (L)](/TheRenegadeCoder/sample-programs/wiki/L) | [Next (N)](/TheRenegadeCoder/sample-programs/wiki/N)
