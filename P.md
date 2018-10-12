@@ -9,9 +9,9 @@ Language | Article(s) | Issue(s) | # of Snippets
 [Pascal](/TheRenegadeCoder/sample-programs/tree/master/archive/p/pascal) | [Here](https://therenegadecoder.com/tag/pascal) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+pascal) | 1
 [Pony](/TheRenegadeCoder/sample-programs/tree/master/archive/p/pony) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+pony) | 1
 [Picolisp](/TheRenegadeCoder/sample-programs/tree/master/archive/p/picolisp) | [Here](https://therenegadecoder.com/tag/picolisp) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+picolisp) | 2
-[Perl](/TheRenegadeCoder/sample-programs/tree/master/archive/p/perl) | [Here](https://therenegadecoder.com/tag/perl) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+perl) | 2
+[Perl](/TheRenegadeCoder/sample-programs/tree/master/archive/p/perl) | [Here](https://therenegadecoder.com/tag/perl) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+perl) | 3
 [Pyret](/TheRenegadeCoder/sample-programs/tree/master/archive/p/pyret) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+pyret) | 1
-**Totals** |  |  | 22
+**Totals** |  |  | 23
 
 [Previous (O)](/TheRenegadeCoder/sample-programs/wiki/O) | [Next (Q)](/TheRenegadeCoder/sample-programs/wiki/Q)
 ----- | -----
