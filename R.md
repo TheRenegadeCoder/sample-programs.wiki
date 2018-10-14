@@ -7,10 +7,10 @@ Language | Article(s) | Issue(s) | # of Snippets
 [Ring](/TheRenegadeCoder/sample-programs/tree/master/archive/r/ring) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+ring) | 1
 [Rexx](/TheRenegadeCoder/sample-programs/tree/master/archive/r/rexx) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+rexx) | 1
 [Red](/TheRenegadeCoder/sample-programs/tree/master/archive/r/red) | [Here](https://therenegadecoder.com/tag/red) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+red) | 1
-[Ruby](/TheRenegadeCoder/sample-programs/tree/master/archive/r/ruby) | [Here](https://therenegadecoder.com/tag/ruby) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+ruby) | 6
+[Ruby](/TheRenegadeCoder/sample-programs/tree/master/archive/r/ruby) | [Here](https://therenegadecoder.com/tag/ruby) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+ruby) | 7
 [R](/TheRenegadeCoder/sample-programs/tree/master/archive/r/r) | [Here](https://therenegadecoder.com/tag/r) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+r) | 1
 [Racket](/TheRenegadeCoder/sample-programs/tree/master/archive/r/racket) | [Here](https://therenegadecoder.com/tag/racket) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+racket) | 1
-**Totals** |  |  | 17
+**Totals** |  |  | 18
 
 [Previous (Q)](/TheRenegadeCoder/sample-programs/wiki/Q) | [Next (S)](/TheRenegadeCoder/sample-programs/wiki/S)
 ----- | -----
