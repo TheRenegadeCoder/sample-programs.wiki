@@ -6,10 +6,10 @@ Language | Article(s) | Issue(s) | # of Snippets
 [Gravity](/TheRenegadeCoder/sample-programs/tree/master/archive/g/gravity) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+gravity) | 1
 [Goby](/TheRenegadeCoder/sample-programs/tree/master/archive/g/goby) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+goby) | 1
 [Google-apps-script](/TheRenegadeCoder/sample-programs/tree/master/archive/g/google-apps-script) | [Here](https://therenegadecoder.com/tag/google-apps-script) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+google+apps+script) | 1
-[Go](/TheRenegadeCoder/sample-programs/tree/master/archive/g/go) | [Here](https://therenegadecoder.com/tag/go) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+go) | 4
+[Go](/TheRenegadeCoder/sample-programs/tree/master/archive/g/go) | [Here](https://therenegadecoder.com/tag/go) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+go) | 5
 [Groovy](/TheRenegadeCoder/sample-programs/tree/master/archive/g/groovy) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+groovy) | 2
 [Golo](/TheRenegadeCoder/sample-programs/tree/master/archive/g/golo) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+golo) | 1
-**Totals** |  |  | 10
+**Totals** |  |  | 11
 
 [Previous (F)](/TheRenegadeCoder/sample-programs/wiki/F) | [Next (H)](/TheRenegadeCoder/sample-programs/wiki/H)
 ----- | -----
