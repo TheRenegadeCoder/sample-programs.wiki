@@ -3,11 +3,11 @@ The following table contains all the existing languages
 
 Language | Article(s) | Issue(s) | # of Snippets
 ----- | ----- | ----- | -----
-[Bash](/TheRenegadeCoder/sample-programs/tree/master/archive/b/bash) | [Here](https://therenegadecoder.com/tag/bash) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+bash) | 5
+[Bash](/TheRenegadeCoder/sample-programs/tree/master/archive/b/bash) | [Here](https://therenegadecoder.com/tag/bash) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+bash) | 6
 [Befunge](/TheRenegadeCoder/sample-programs/tree/master/archive/b/befunge) | [Here](https://therenegadecoder.com/tag/befunge) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+befunge) | 2
 [Brainfuck](/TheRenegadeCoder/sample-programs/tree/master/archive/b/brainfuck) | [Here](https://therenegadecoder.com/tag/brainfuck) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+brainfuck) | 3
 [Ballerina](/TheRenegadeCoder/sample-programs/tree/master/archive/b/ballerina) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+ballerina) | 1
-**Totals** |  |  | 11
+**Totals** |  |  | 12
 
 [Previous (A)](/TheRenegadeCoder/sample-programs/wiki/A) | [Next (C)](/TheRenegadeCoder/sample-programs/wiki/C)
 ----- | -----
