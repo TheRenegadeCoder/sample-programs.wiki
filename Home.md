@@ -9,10 +9,6 @@ To follow the recommended GitHub community standards, we have a
 [contribution instructions][2] page that you should refer to before contributing
 to the repo.
 
-As an added note, [jrg][3] tries to write articles for all of the contributions,
-however, if you're interested in helping out on this front, [create an account][5] 
-on The Renegade Coder and let him know, so you can get your privileges elevated.
-
 ## Wiki Layout
 
 On the right is the navigation bar which contains links to various language 
