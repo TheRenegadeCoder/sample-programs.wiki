@@ -10,7 +10,8 @@ Language | Article(s) | Issue(s) | # of Snippets
 [Fortran](/TheRenegadeCoder/sample-programs/tree/master/archive/f/fortran) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+fortran) | 2
 [F-sharp](/TheRenegadeCoder/sample-programs/tree/master/archive/f/f-sharp) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+f+sharp) | 1
 [Factor](/TheRenegadeCoder/sample-programs/tree/master/archive/f/factor) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+factor) | 1
-**Totals** |  |  | 8
+[Frege](/TheRenegadeCoder/sample-programs/tree/master/archive/f/frege) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+frege) | 1
+**Totals** |  |  | 9
 
 [Previous (E)](/TheRenegadeCoder/sample-programs/wiki/E) | [Next (G)](/TheRenegadeCoder/sample-programs/wiki/G)
 ----- | -----
