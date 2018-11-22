@@ -1,0 +1,10 @@
+The following table contains all the existing languages
+                    in the repository that start with the letter I:
+
+Language | Article(s) | Issue(s) | # of Snippets
+----- | ----- | ----- | -----
+[Idris](/TheRenegadeCoder/sample-programs/tree/master/archive/i/idris) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+idris) | 1
+**Totals** |  |  | 1
+
+[Previous (H)](/TheRenegadeCoder/sample-programs/wiki/H) | [Next (J)](/TheRenegadeCoder/sample-programs/wiki/J)
+----- | -----
