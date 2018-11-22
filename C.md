@@ -11,7 +11,8 @@ Language | Article(s) | Issue(s) | # of Snippets
 [C](/TheRenegadeCoder/sample-programs/tree/master/archive/c/c) | [Here](https://therenegadecoder.com/tag/c) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+c) | 11
 [Carp](/TheRenegadeCoder/sample-programs/tree/master/archive/c/carp) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+carp) | 1
 [Clipper](/TheRenegadeCoder/sample-programs/tree/master/archive/c/clipper) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+clipper) | 1
-**Totals** |  |  | 29
+[Chapel](/TheRenegadeCoder/sample-programs/tree/master/archive/c/chapel) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+chapel) | 1
+**Totals** |  |  | 30
 
 [Previous (B)](/TheRenegadeCoder/sample-programs/wiki/B) | [Next (D)](/TheRenegadeCoder/sample-programs/wiki/D)
 ----- | -----
