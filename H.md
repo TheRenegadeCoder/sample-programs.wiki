@@ -3,9 +3,9 @@ The following table contains all the existing languages
 
 Language | Article(s) | Issue(s) | # of Snippets
 ----- | ----- | ----- | -----
-[Haskell](/TheRenegadeCoder/sample-programs/tree/master/archive/h/haskell) | [Here](https://therenegadecoder.com/tag/haskell) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+haskell) | 18
+[Haskell](/TheRenegadeCoder/sample-programs/tree/master/archive/h/haskell) | [Here](https://therenegadecoder.com/tag/haskell) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+haskell) | 19
 [Hack](/TheRenegadeCoder/sample-programs/tree/master/archive/h/hack) | [Here](https://therenegadecoder.com/tag/hack) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+hack) | 1
-**Totals** |  |  | 19
+**Totals** |  |  | 20
 
 [Previous (G)](/TheRenegadeCoder/sample-programs/wiki/G) | [Next (I)](/TheRenegadeCoder/sample-programs/wiki/I)
 ----- | -----
