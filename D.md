@@ -3,11 +3,11 @@ The following table contains all the existing languages
 
 Language | Article(s) | Issue(s) | # of Snippets
 ----- | ----- | ----- | -----
-[Dart](/TheRenegadeCoder/sample-programs/tree/master/archive/d/dart) | [Here](https://therenegadecoder.com/tag/dart) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+dart) | 2
-[Dale](/TheRenegadeCoder/sample-programs/tree/master/archive/d/dale) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+dale) | 1
-[Dusk](/TheRenegadeCoder/sample-programs/tree/master/archive/d/dusk) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+dusk) | 1
 [D](/TheRenegadeCoder/sample-programs/tree/master/archive/d/d) | [Here](https://therenegadecoder.com/tag/d) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+d) | 2
+[Dale](/TheRenegadeCoder/sample-programs/tree/master/archive/d/dale) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+dale) | 1
+[Dart](/TheRenegadeCoder/sample-programs/tree/master/archive/d/dart) | [Here](https://therenegadecoder.com/tag/dart) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+dart) | 2
 [Dg](/TheRenegadeCoder/sample-programs/tree/master/archive/d/dg) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+dg) | 5
+[Dusk](/TheRenegadeCoder/sample-programs/tree/master/archive/d/dusk) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+dusk) | 1
 **Totals** |  |  | 11
 
 [Previous (C)](/TheRenegadeCoder/sample-programs/wiki/C) | [Next (E)](/TheRenegadeCoder/sample-programs/wiki/E)

@@ -3,10 +3,10 @@ The following table contains all the existing languages
 
 Language | Article(s) | Issue(s) | # of Snippets
 ----- | ----- | ----- | -----
-[Agda](/TheRenegadeCoder/sample-programs/tree/master/archive/a/agda) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+agda) | 1
 [Abap](/TheRenegadeCoder/sample-programs/tree/master/archive/a/abap) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+abap) | 1
-[Algol68](/TheRenegadeCoder/sample-programs/tree/master/archive/a/algol68) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+algol68) | 1
 [Ada](/TheRenegadeCoder/sample-programs/tree/master/archive/a/ada) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+ada) | 1
+[Agda](/TheRenegadeCoder/sample-programs/tree/master/archive/a/agda) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+agda) | 1
+[Algol68](/TheRenegadeCoder/sample-programs/tree/master/archive/a/algol68) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+algol68) | 1
 [Applescript](/TheRenegadeCoder/sample-programs/tree/master/archive/a/applescript) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+applescript) | 1
 **Totals** |  |  | 5
 
