@@ -18,8 +18,8 @@ Collection | # of Languages | # of Snippets
 [P](/TheRenegadeCoder/sample-programs/wiki/P) | 9 | 38
 [Q](/TheRenegadeCoder/sample-programs/wiki/Q) | 1 | 1
 [R](/TheRenegadeCoder/sample-programs/wiki/R) | 7 | 20
-[S](/TheRenegadeCoder/sample-programs/wiki/S) | 6 | 11
+[S](/TheRenegadeCoder/sample-programs/wiki/S) | 6 | 12
 [T](/TheRenegadeCoder/sample-programs/wiki/T) | 3 | 8
 [V](/TheRenegadeCoder/sample-programs/wiki/V) | 3 | 6
 [W](/TheRenegadeCoder/sample-programs/wiki/W) | 3 | 3
-**Totals** | 106 | 269
+**Totals** | 106 | 270
