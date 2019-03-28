@@ -3,15 +3,15 @@ The following table contains all the existing languages
 
 Language | Article(s) | Issue(s) | # of Snippets
 ----- | ----- | ----- | -----
-[Pascal](/TheRenegadeCoder/sample-programs/tree/master/archive/p/pascal) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+pascal) | 2
-[Perl](/TheRenegadeCoder/sample-programs/tree/master/archive/p/perl) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+perl) | 4
-[Php](/TheRenegadeCoder/sample-programs/tree/master/archive/p/php) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+php) | 4
-[Picolisp](/TheRenegadeCoder/sample-programs/tree/master/archive/p/picolisp) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+picolisp) | 2
+[Pascal](/TheRenegadeCoder/sample-programs/tree/master/archive/p/pascal) | [Here](https://therenegadecoder.com/tag/pascal) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+pascal) | 2
+[Perl](/TheRenegadeCoder/sample-programs/tree/master/archive/p/perl) | [Here](https://therenegadecoder.com/tag/perl) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+perl) | 4
+[Php](/TheRenegadeCoder/sample-programs/tree/master/archive/p/php) | [Here](https://therenegadecoder.com/tag/php) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+php) | 4
+[Picolisp](/TheRenegadeCoder/sample-programs/tree/master/archive/p/picolisp) | [Here](https://therenegadecoder.com/tag/picolisp) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+picolisp) | 2
 [Pony](/TheRenegadeCoder/sample-programs/tree/master/archive/p/pony) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+pony) | 1
-[Powershell](/TheRenegadeCoder/sample-programs/tree/master/archive/p/powershell) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+powershell) | 3
+[Powershell](/TheRenegadeCoder/sample-programs/tree/master/archive/p/powershell) | [Here](https://therenegadecoder.com/tag/powershell) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+powershell) | 3
 [Purescript](/TheRenegadeCoder/sample-programs/tree/master/archive/p/purescript) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+purescript) | 1
 [Pyret](/TheRenegadeCoder/sample-programs/tree/master/archive/p/pyret) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+pyret) | 1
-[Python](/TheRenegadeCoder/sample-programs/tree/master/archive/p/python) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+python) | 21
+[Python](/TheRenegadeCoder/sample-programs/tree/master/archive/p/python) | [Here](https://therenegadecoder.com/tag/python) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+python) | 21
 **Totals** |  |  | 39
 
 [Previous (O)](/TheRenegadeCoder/sample-programs/wiki/O) | [Next (Q)](/TheRenegadeCoder/sample-programs/wiki/Q)

@@ -3,9 +3,9 @@ The following table contains all the existing languages
 
 Language | Article(s) | Issue(s) | # of Snippets
 ----- | ----- | ----- | -----
-[Java](/TheRenegadeCoder/sample-programs/tree/master/archive/j/java) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+java) | 8
-[Javascript](/TheRenegadeCoder/sample-programs/tree/master/archive/j/javascript) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+javascript) | 5
-[Julia](/TheRenegadeCoder/sample-programs/tree/master/archive/j/julia) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+julia) | 5
+[Java](/TheRenegadeCoder/sample-programs/tree/master/archive/j/java) | [Here](https://therenegadecoder.com/tag/java) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+java) | 8
+[Javascript](/TheRenegadeCoder/sample-programs/tree/master/archive/j/javascript) | [Here](https://therenegadecoder.com/tag/javascript) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+javascript) | 5
+[Julia](/TheRenegadeCoder/sample-programs/tree/master/archive/j/julia) | [Here](https://therenegadecoder.com/tag/julia) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+julia) | 5
 **Totals** |  |  | 18
 
 [Previous (I)](/TheRenegadeCoder/sample-programs/wiki/I) | [Next (K)](/TheRenegadeCoder/sample-programs/wiki/K)
