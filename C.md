@@ -3,7 +3,7 @@ The following table contains all the existing languages
 
 Language | Article(s) | Issue(s) | Test(s) | # of Snippets
 ----- | ----- | ----- | ----- | -----
-[C](/TheRenegadeCoder/sample-programs/tree/master/archive/c/c) | [Here](https://therenegadecoder.com/tag/c) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+c) |  | 12
+[C](/TheRenegadeCoder/sample-programs/tree/master/archive/c/c) | [Here](https://therenegadecoder.com/tag/c) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+c) | [Here](/TheRenegadeCoder/sample-programs/tree/master/archive/c/c/testinfo.yml) | 12
 [C-plus-plus](/TheRenegadeCoder/sample-programs/tree/master/archive/c/c-plus-plus) | [Here](https://therenegadecoder.com/tag/c-plus-plus) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+c+plus+plus) | [Here](/TheRenegadeCoder/sample-programs/tree/master/archive/c/c-plus-plus/testinfo.yml) | 4
 [C-sharp](/TheRenegadeCoder/sample-programs/tree/master/archive/c/c-sharp) | [Here](https://therenegadecoder.com/tag/c-sharp) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+c+sharp) |  | 18
 [C-star](/TheRenegadeCoder/sample-programs/tree/master/archive/c/c-star) | [Here](https://therenegadecoder.com/tag/c-star) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+c+star) |  | 1
