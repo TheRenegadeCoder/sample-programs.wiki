@@ -10,7 +10,7 @@ Language | Article(s) | Issue(s) | Test(s) | # of Snippets
 [Google-apps-script](/TheRenegadeCoder/sample-programs/tree/master/archive/g/google-apps-script) | [Here](https://therenegadecoder.com/tag/google-apps-script) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+google+apps+script) |  | 1
 [Gravity](/TheRenegadeCoder/sample-programs/tree/master/archive/g/gravity) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+gravity) |  | 1
 [Groovy](/TheRenegadeCoder/sample-programs/tree/master/archive/g/groovy) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+groovy) |  | 2
-**Totals** |  |  | 26
+**Totals** |  |  |  | 26
 
 [Previous (F)](/TheRenegadeCoder/sample-programs/wiki/F) | [Next (H)](/TheRenegadeCoder/sample-programs/wiki/H)
 ----- | -----

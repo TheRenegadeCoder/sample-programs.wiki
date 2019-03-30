@@ -8,7 +8,7 @@ Language | Article(s) | Issue(s) | Test(s) | # of Snippets
 [Little](/TheRenegadeCoder/sample-programs/tree/master/archive/l/little) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+little) |  | 1
 [Lolcode](/TheRenegadeCoder/sample-programs/tree/master/archive/l/lolcode) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+lolcode) |  | 1
 [Lua](/TheRenegadeCoder/sample-programs/tree/master/archive/l/lua) | [Here](https://therenegadecoder.com/tag/lua) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+lua) |  | 3
-**Totals** |  |  | 8
+**Totals** |  |  |  | 8
 
 [Previous (K)](/TheRenegadeCoder/sample-programs/wiki/K) | [Next (M)](/TheRenegadeCoder/sample-programs/wiki/M)
 ----- | -----

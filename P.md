@@ -12,7 +12,7 @@ Language | Article(s) | Issue(s) | Test(s) | # of Snippets
 [Purescript](/TheRenegadeCoder/sample-programs/tree/master/archive/p/purescript) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+purescript) |  | 1
 [Pyret](/TheRenegadeCoder/sample-programs/tree/master/archive/p/pyret) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+pyret) |  | 1
 [Python](/TheRenegadeCoder/sample-programs/tree/master/archive/p/python) | [Here](https://therenegadecoder.com/tag/python) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+python) | [Here](/TheRenegadeCoder/sample-programs/tree/master/archive/p/python/testinfo.yml) | 20
-**Totals** |  |  | 37
+**Totals** |  |  |  | 37
 
 [Previous (O)](/TheRenegadeCoder/sample-programs/wiki/O) | [Next (Q)](/TheRenegadeCoder/sample-programs/wiki/Q)
 ----- | -----

@@ -6,7 +6,7 @@ Language | Article(s) | Issue(s) | Test(s) | # of Snippets
 [Matlab](/TheRenegadeCoder/sample-programs/tree/master/archive/m/matlab) | [Here](https://therenegadecoder.com/tag/matlab) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+matlab) |  | 1
 [Mojiscript](/TheRenegadeCoder/sample-programs/tree/master/archive/m/mojiscript) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+mojiscript) |  | 1
 [Moonscript](/TheRenegadeCoder/sample-programs/tree/master/archive/m/moonscript) | [Here](https://therenegadecoder.com/tag/moonscript) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+moonscript) |  | 1
-**Totals** |  |  | 3
+**Totals** |  |  |  | 3
 
 [Previous (L)](/TheRenegadeCoder/sample-programs/wiki/L) | [Next (N)](/TheRenegadeCoder/sample-programs/wiki/N)
 ----- | -----

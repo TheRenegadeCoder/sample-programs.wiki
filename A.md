@@ -8,7 +8,7 @@ Language | Article(s) | Issue(s) | Test(s) | # of Snippets
 [Agda](/TheRenegadeCoder/sample-programs/tree/master/archive/a/agda) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+agda) |  | 1
 [Algol68](/TheRenegadeCoder/sample-programs/tree/master/archive/a/algol68) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+algol68) |  | 1
 [Applescript](/TheRenegadeCoder/sample-programs/tree/master/archive/a/applescript) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+applescript) |  | 1
-**Totals** |  |  | 5
+**Totals** |  |  |  | 5
 
 [Previous (W)](/TheRenegadeCoder/sample-programs/wiki/W) | [Next (B)](/TheRenegadeCoder/sample-programs/wiki/B)
 ----- | -----

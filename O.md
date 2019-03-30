@@ -10,7 +10,7 @@ Language | Article(s) | Issue(s) | Test(s) | # of Snippets
 [Opa](/TheRenegadeCoder/sample-programs/tree/master/archive/o/opa) | [Here](https://therenegadecoder.com/tag/opa) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+opa) |  | 1
 [Orc](/TheRenegadeCoder/sample-programs/tree/master/archive/o/orc) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+orc) |  | 1
 [Owl-lisp](/TheRenegadeCoder/sample-programs/tree/master/archive/o/owl-lisp) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+owl+lisp) |  | 1
-**Totals** |  |  | 7
+**Totals** |  |  |  | 7
 
 [Previous (N)](/TheRenegadeCoder/sample-programs/wiki/N) | [Next (P)](/TheRenegadeCoder/sample-programs/wiki/P)
 ----- | -----
