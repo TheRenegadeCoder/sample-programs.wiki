@@ -10,7 +10,7 @@ Language | Article(s) | Issue(s) | Test(s) | # of Snippets
 [Ferret](/TheRenegadeCoder/sample-programs/tree/master/archive/f/ferret) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+ferret) |  | 1
 [Fetlang](/TheRenegadeCoder/sample-programs/tree/master/archive/f/fetlang) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+fetlang) |  | 1
 [Forth](/TheRenegadeCoder/sample-programs/tree/master/archive/f/forth) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+forth) |  | 1
-[Fortran](/TheRenegadeCoder/sample-programs/tree/master/archive/f/fortran) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+fortran) |  | 2
+[Fortran](/TheRenegadeCoder/sample-programs/tree/master/archive/f/fortran) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+fortran) | [Here](/TheRenegadeCoder/sample-programs/tree/master/archive/f/fortran/testinfo.yml) | 2
 [Frege](/TheRenegadeCoder/sample-programs/tree/master/archive/f/frege) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+frege) |  | 1
 **Totals** |  |  |  | 10
 
