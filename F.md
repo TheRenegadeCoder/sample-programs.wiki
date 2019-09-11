@@ -3,7 +3,7 @@ The following table contains all the existing languages
 
 Language | Article(s) | Issue(s) | Test(s) | # of Snippets
 ----- | ----- | ----- | ----- | -----
-[F-sharp](/TheRenegadeCoder/sample-programs/tree/master/archive/f/f-sharp) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+f+sharp) |  | 1
+[F-sharp](/TheRenegadeCoder/sample-programs/tree/master/archive/f/f-sharp) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+f+sharp) | [Here](/TheRenegadeCoder/sample-programs/tree/master/archive/f/f-sharp/testinfo.yml) | 1
 [Factor](/TheRenegadeCoder/sample-programs/tree/master/archive/f/factor) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+factor) |  | 1
 [Felix](/TheRenegadeCoder/sample-programs/tree/master/archive/f/felix) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+felix) |  | 1
 [Fennel](/TheRenegadeCoder/sample-programs/tree/master/archive/f/fennel) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+fennel) |  | 1
