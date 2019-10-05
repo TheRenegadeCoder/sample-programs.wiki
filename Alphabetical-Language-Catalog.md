@@ -21,5 +21,5 @@ Collection | # of Languages | # of Snippets
 [S](/TheRenegadeCoder/sample-programs/wiki/S) | 6 | 16
 [T](/TheRenegadeCoder/sample-programs/wiki/T) | 4 | 9
 [V](/TheRenegadeCoder/sample-programs/wiki/V) | 3 | 6
-[W](/TheRenegadeCoder/sample-programs/wiki/W) | 3 | 3
-**Totals** | 111 | 296
+[W](/TheRenegadeCoder/sample-programs/wiki/W) | 4 | 4
+**Totals** | 112 | 297
