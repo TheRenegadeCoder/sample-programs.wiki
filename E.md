@@ -8,9 +8,9 @@ Language | Article(s) | Issue(s) | Test(s) | # of Snippets
 [Elixir](/TheRenegadeCoder/sample-programs/tree/master/archive/e/elixir) | [Here](https://therenegadecoder.com/tag/elixir) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+elixir) |  | 4
 [Elm](/TheRenegadeCoder/sample-programs/tree/master/archive/e/elm) | [Here](https://therenegadecoder.com/tag/elm) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+elm) |  | 1
 [Emojicode](/TheRenegadeCoder/sample-programs/tree/master/archive/e/emojicode) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+emojicode) |  | 1
-[Erlang](/TheRenegadeCoder/sample-programs/tree/master/archive/e/erlang) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+erlang) |  | 4
+[Erlang](/TheRenegadeCoder/sample-programs/tree/master/archive/e/erlang) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+erlang) |  | 5
 [Eve](/TheRenegadeCoder/sample-programs/tree/master/archive/e/eve) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+eve) |  | 1
-**Totals** |  |  |  | 13
+**Totals** |  |  |  | 14
 
 [Previous (D)](/TheRenegadeCoder/sample-programs/wiki/D) | [Next (F)](/TheRenegadeCoder/sample-programs/wiki/F)
 ----- | -----
