@@ -6,6 +6,7 @@ Language | Article(s) | Issue(s) | Test(s) | # of Snippets
 [P](/TheRenegadeCoder/sample-programs/tree/master/archive/p/p) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+p) |  | 1
 [Pascal](/TheRenegadeCoder/sample-programs/tree/master/archive/p/pascal) | [Here](https://therenegadecoder.com/tag/pascal) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+pascal) |  | 2
 [Perl](/TheRenegadeCoder/sample-programs/tree/master/archive/p/perl) | [Here](https://therenegadecoder.com/tag/perl) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+perl) | [Here](/TheRenegadeCoder/sample-programs/tree/master/archive/p/perl/testinfo.yml) | 3
+[Perl6](/TheRenegadeCoder/sample-programs/tree/master/archive/p/perl6) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+perl6) |  | 1
 [Php](/TheRenegadeCoder/sample-programs/tree/master/archive/p/php) | [Here](https://therenegadecoder.com/tag/php) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+php) |  | 9
 [Picolisp](/TheRenegadeCoder/sample-programs/tree/master/archive/p/picolisp) | [Here](https://therenegadecoder.com/tag/picolisp) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+picolisp) |  | 2
 [Pony](/TheRenegadeCoder/sample-programs/tree/master/archive/p/pony) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+pony) |  | 1
@@ -13,7 +14,7 @@ Language | Article(s) | Issue(s) | Test(s) | # of Snippets
 [Purescript](/TheRenegadeCoder/sample-programs/tree/master/archive/p/purescript) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+purescript) |  | 1
 [Pyret](/TheRenegadeCoder/sample-programs/tree/master/archive/p/pyret) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+pyret) |  | 1
 [Python](/TheRenegadeCoder/sample-programs/tree/master/archive/p/python) | [Here](https://therenegadecoder.com/tag/python) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+python) | [Here](/TheRenegadeCoder/sample-programs/tree/master/archive/p/python/testinfo.yml) | 23
-**Totals** |  |  |  | 46
+**Totals** |  |  |  | 47
 
 [Previous (O)](/TheRenegadeCoder/sample-programs/wiki/O) | [Next (Q)](/TheRenegadeCoder/sample-programs/wiki/Q)
 ----- | -----
