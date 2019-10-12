@@ -8,8 +8,8 @@ Language | Article(s) | Issue(s) | Test(s) | # of Snippets
 [Shen](/TheRenegadeCoder/sample-programs/tree/master/archive/s/shen) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+shen) |  | 1
 [Smalltalk](/TheRenegadeCoder/sample-programs/tree/master/archive/s/smalltalk) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+smalltalk) |  | 1
 [Solidity](/TheRenegadeCoder/sample-programs/tree/master/archive/s/solidity) | [Here](https://therenegadecoder.com/tag/solidity) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+solidity) |  | 1
-[Swift](/TheRenegadeCoder/sample-programs/tree/master/archive/s/swift) | [Here](https://therenegadecoder.com/tag/swift) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+swift) |  | 4
-**Totals** |  |  |  | 16
+[Swift](/TheRenegadeCoder/sample-programs/tree/master/archive/s/swift) | [Here](https://therenegadecoder.com/tag/swift) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+swift) |  | 5
+**Totals** |  |  |  | 17
 
 [Previous (R)](/TheRenegadeCoder/sample-programs/wiki/R) | [Next (T)](/TheRenegadeCoder/sample-programs/wiki/T)
 ----- | -----
