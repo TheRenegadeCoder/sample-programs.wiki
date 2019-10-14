@@ -1,7 +1,7 @@
 Collection | # of Languages | # of Snippets
 ----- | ----- | -----
 [A](/TheRenegadeCoder/sample-programs/wiki/A) | 6 | 6
-[B](/TheRenegadeCoder/sample-programs/wiki/B) | 4 | 16
+[B](/TheRenegadeCoder/sample-programs/wiki/B) | 4 | 17
 [C](/TheRenegadeCoder/sample-programs/wiki/C) | 11 | 60
 [D](/TheRenegadeCoder/sample-programs/wiki/D) | 5 | 11
 [E](/TheRenegadeCoder/sample-programs/wiki/E) | 7 | 17
@@ -22,4 +22,4 @@ Collection | # of Languages | # of Snippets
 [T](/TheRenegadeCoder/sample-programs/wiki/T) | 4 | 13
 [V](/TheRenegadeCoder/sample-programs/wiki/V) | 3 | 6
 [W](/TheRenegadeCoder/sample-programs/wiki/W) | 4 | 4
-**Totals** | 115 | 353
+**Totals** | 115 | 354
