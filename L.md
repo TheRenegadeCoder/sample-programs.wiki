@@ -9,9 +9,9 @@ Language | Article(s) | Issue(s) | Test(s) | # of Snippets
 [Livescript](/TheRenegadeCoder/sample-programs/tree/master/archive/l/livescript) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+livescript) |  | 1
 [Lobster](/TheRenegadeCoder/sample-programs/tree/master/archive/l/lobster) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+lobster) |  | 1
 [Lolcode](/TheRenegadeCoder/sample-programs/tree/master/archive/l/lolcode) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+lolcode) |  | 1
-[Lua](/TheRenegadeCoder/sample-programs/tree/master/archive/l/lua) | [Here](https://therenegadecoder.com/tag/lua) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+lua) |  | 7
+[Lua](/TheRenegadeCoder/sample-programs/tree/master/archive/l/lua) | [Here](https://therenegadecoder.com/tag/lua) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+lua) |  | 8
 [Lucee](/TheRenegadeCoder/sample-programs/tree/master/archive/l/lucee) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+lucee) |  | 1
-**Totals** |  |  |  | 15
+**Totals** |  |  |  | 16
 
 [Previous (K)](/TheRenegadeCoder/sample-programs/wiki/K) | [Next (M)](/TheRenegadeCoder/sample-programs/wiki/M)
 ----- | -----
