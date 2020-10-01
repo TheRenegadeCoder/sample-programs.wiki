@@ -9,8 +9,8 @@ Language | Article(s) | Issue(s) | Test(s) | # of Snippets
 [Rexx](/TheRenegadeCoder/sample-programs/tree/master/archive/r/rexx) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+rexx) |  | 1
 [Ring](/TheRenegadeCoder/sample-programs/tree/master/archive/r/ring) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+ring) |  | 1
 [Ruby](/TheRenegadeCoder/sample-programs/tree/master/archive/r/ruby) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+ruby) | [Here](/TheRenegadeCoder/sample-programs/tree/master/archive/r/ruby/testinfo.yml) | 9
-[Rust](/TheRenegadeCoder/sample-programs/tree/master/archive/r/rust) | [Here](https://sample-programs.therenegadecoder.com/languages/rust) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+rust) |  | 10
-**Totals** |  |  |  | 27
+[Rust](/TheRenegadeCoder/sample-programs/tree/master/archive/r/rust) | [Here](https://sample-programs.therenegadecoder.com/languages/rust) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+rust) |  | 11
+**Totals** |  |  |  | 28
 
 [Previous (Q)](/TheRenegadeCoder/sample-programs/wiki/Q) | [Next (S)](/TheRenegadeCoder/sample-programs/wiki/S)
 ----- | -----
