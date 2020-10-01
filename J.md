@@ -5,9 +5,9 @@ Language | Article(s) | Issue(s) | Test(s) | # of Snippets
 ----- | ----- | ----- | ----- | -----
 [Janet](/TheRenegadeCoder/sample-programs/tree/master/archive/j/janet) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+janet) |  | 1
 [Java](/TheRenegadeCoder/sample-programs/tree/master/archive/j/java) | [Here](https://sample-programs.therenegadecoder.com/languages/java) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+java) | [Here](/TheRenegadeCoder/sample-programs/tree/master/archive/j/java/testinfo.yml) | 20
-[Javascript](/TheRenegadeCoder/sample-programs/tree/master/archive/j/javascript) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+javascript) | [Here](/TheRenegadeCoder/sample-programs/tree/master/archive/j/javascript/testinfo.yml) | 22
+[Javascript](/TheRenegadeCoder/sample-programs/tree/master/archive/j/javascript) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+javascript) | [Here](/TheRenegadeCoder/sample-programs/tree/master/archive/j/javascript/testinfo.yml) | 23
 [Julia](/TheRenegadeCoder/sample-programs/tree/master/archive/j/julia) | [Here](https://sample-programs.therenegadecoder.com/languages/julia) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+julia) | [Here](/TheRenegadeCoder/sample-programs/tree/master/archive/j/julia/testinfo.yml) | 4
-**Totals** |  |  |  | 47
+**Totals** |  |  |  | 48
 
 [Previous (I)](/TheRenegadeCoder/sample-programs/wiki/I) | [Next (K)](/TheRenegadeCoder/sample-programs/wiki/K)
 ----- | -----
