@@ -15,11 +15,11 @@ Collection | # of Languages | # of Snippets
 [M](/TheRenegadeCoder/sample-programs/wiki/M) | 4 | 10
 [N](/TheRenegadeCoder/sample-programs/wiki/N) | 2 | 5
 [O](/TheRenegadeCoder/sample-programs/wiki/O) | 7 | 12
-[P](/TheRenegadeCoder/sample-programs/wiki/P) | 11 | 77
+[P](/TheRenegadeCoder/sample-programs/wiki/P) | 11 | 80
 [Q](/TheRenegadeCoder/sample-programs/wiki/Q) | 1 | 1
 [R](/TheRenegadeCoder/sample-programs/wiki/R) | 7 | 28
 [S](/TheRenegadeCoder/sample-programs/wiki/S) | 7 | 23
 [T](/TheRenegadeCoder/sample-programs/wiki/T) | 4 | 13
 [V](/TheRenegadeCoder/sample-programs/wiki/V) | 3 | 9
 [W](/TheRenegadeCoder/sample-programs/wiki/W) | 4 | 4
-**Totals** | 121 | 488
+**Totals** | 121 | 491
