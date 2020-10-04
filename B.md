@@ -4,12 +4,12 @@ The following table contains all the existing languages
 Language | Article(s) | Issue(s) | Test(s) | # of Snippets
 ----- | ----- | ----- | ----- | -----
 [Ballerina](/TheRenegadeCoder/sample-programs/tree/master/archive/b/ballerina) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+ballerina) |  | 1
-[Bash](/TheRenegadeCoder/sample-programs/tree/master/archive/b/bash) | [Here](https://sample-programs.therenegadecoder.com/languages/bash) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+bash) | [Here](/TheRenegadeCoder/sample-programs/tree/master/archive/b/bash/testinfo.yml) | 14
+[Bash](/TheRenegadeCoder/sample-programs/tree/master/archive/b/bash) | [Here](https://sample-programs.therenegadecoder.com/languages/bash) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+bash) | [Here](/TheRenegadeCoder/sample-programs/tree/master/archive/b/bash/testinfo.yml) | 15
 [Batch](/TheRenegadeCoder/sample-programs/tree/master/archive/b/batch) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+batch) |  | 1
 [Befunge](/TheRenegadeCoder/sample-programs/tree/master/archive/b/befunge) | [Here](https://sample-programs.therenegadecoder.com/languages/befunge) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+befunge) |  | 3
 [Boo](/TheRenegadeCoder/sample-programs/tree/master/archive/b/boo) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+boo) |  | 2
 [Brainfuck](/TheRenegadeCoder/sample-programs/tree/master/archive/b/brainfuck) | [Here](https://sample-programs.therenegadecoder.com/languages/brainfuck) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+brainfuck) |  | 3
-**Totals** |  |  |  | 24
+**Totals** |  |  |  | 25
 
 [Previous (A)](/TheRenegadeCoder/sample-programs/wiki/A) | [Next (C)](/TheRenegadeCoder/sample-programs/wiki/C)
 ----- | -----
