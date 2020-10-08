@@ -13,5 +13,5 @@ Language | Article(s) | Issue(s) | Test(s) | # of Snippets
 [Autohotkey](/TheRenegadeCoder/sample-programs/tree/master/archive/a/autohotkey) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+autohotkey) |  | 1
 **Totals** |  |  |  | 9
 
-[Previous (W)](/TheRenegadeCoder/sample-programs/wiki/W) | [Next (B)](/TheRenegadeCoder/sample-programs/wiki/B)
+[Previous (Z)](/TheRenegadeCoder/sample-programs/wiki/Z) | [Next (B)](/TheRenegadeCoder/sample-programs/wiki/B)
 ----- | -----
