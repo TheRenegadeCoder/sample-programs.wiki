@@ -1,26 +1,26 @@
-Collection | # of Languages | # of Snippets
------ | ----- | -----
-[A](/TheRenegadeCoder/sample-programs/wiki/A) | 8 | 9
-[B](/TheRenegadeCoder/sample-programs/wiki/B) | 7 | 27
-[C](/TheRenegadeCoder/sample-programs/wiki/C) | 11 | 86
-[D](/TheRenegadeCoder/sample-programs/wiki/D) | 6 | 25
-[E](/TheRenegadeCoder/sample-programs/wiki/E) | 7 | 19
-[F](/TheRenegadeCoder/sample-programs/wiki/F) | 10 | 13
-[G](/TheRenegadeCoder/sample-programs/wiki/G) | 8 | 36
-[H](/TheRenegadeCoder/sample-programs/wiki/H) | 2 | 22
-[I](/TheRenegadeCoder/sample-programs/wiki/I) | 1 | 1
-[J](/TheRenegadeCoder/sample-programs/wiki/J) | 4 | 56
-[K](/TheRenegadeCoder/sample-programs/wiki/K) | 3 | 21
-[L](/TheRenegadeCoder/sample-programs/wiki/L) | 8 | 30
-[M](/TheRenegadeCoder/sample-programs/wiki/M) | 5 | 17
-[N](/TheRenegadeCoder/sample-programs/wiki/N) | 2 | 5
-[O](/TheRenegadeCoder/sample-programs/wiki/O) | 7 | 16
-[P](/TheRenegadeCoder/sample-programs/wiki/P) | 13 | 79
-[Q](/TheRenegadeCoder/sample-programs/wiki/Q) | 1 | 2
-[R](/TheRenegadeCoder/sample-programs/wiki/R) | 7 | 37
-[S](/TheRenegadeCoder/sample-programs/wiki/S) | 8 | 27
-[T](/TheRenegadeCoder/sample-programs/wiki/T) | 4 | 13
-[V](/TheRenegadeCoder/sample-programs/wiki/V) | 3 | 9
-[W](/TheRenegadeCoder/sample-programs/wiki/W) | 4 | 4
-[Z](/TheRenegadeCoder/sample-programs/wiki/Z) | 1 | 1
-**Totals** | 130 | 555
+Collection | # of Languages | # of Snippets | # of Tests
+----- | ----- | ----- | -----
+[A](/TheRenegadeCoder/sample-programs/wiki/A) | 8 | 9 | 0
+[B](/TheRenegadeCoder/sample-programs/wiki/B) | 7 | 27 | 1
+[C](/TheRenegadeCoder/sample-programs/wiki/C) | 11 | 86 | 4
+[D](/TheRenegadeCoder/sample-programs/wiki/D) | 6 | 25 | 1
+[E](/TheRenegadeCoder/sample-programs/wiki/E) | 7 | 19 | 1
+[F](/TheRenegadeCoder/sample-programs/wiki/F) | 10 | 13 | 2
+[G](/TheRenegadeCoder/sample-programs/wiki/G) | 8 | 36 | 2
+[H](/TheRenegadeCoder/sample-programs/wiki/H) | 2 | 22 | 1
+[I](/TheRenegadeCoder/sample-programs/wiki/I) | 1 | 1 | 0
+[J](/TheRenegadeCoder/sample-programs/wiki/J) | 4 | 56 | 3
+[K](/TheRenegadeCoder/sample-programs/wiki/K) | 3 | 21 | 1
+[L](/TheRenegadeCoder/sample-programs/wiki/L) | 8 | 30 | 1
+[M](/TheRenegadeCoder/sample-programs/wiki/M) | 5 | 17 | 0
+[N](/TheRenegadeCoder/sample-programs/wiki/N) | 2 | 5 | 1
+[O](/TheRenegadeCoder/sample-programs/wiki/O) | 7 | 16 | 0
+[P](/TheRenegadeCoder/sample-programs/wiki/P) | 13 | 79 | 4
+[Q](/TheRenegadeCoder/sample-programs/wiki/Q) | 1 | 2 | 0
+[R](/TheRenegadeCoder/sample-programs/wiki/R) | 7 | 37 | 1
+[S](/TheRenegadeCoder/sample-programs/wiki/S) | 8 | 27 | 1
+[T](/TheRenegadeCoder/sample-programs/wiki/T) | 4 | 13 | 0
+[V](/TheRenegadeCoder/sample-programs/wiki/V) | 3 | 9 | 0
+[W](/TheRenegadeCoder/sample-programs/wiki/W) | 4 | 4 | 0
+[Z](/TheRenegadeCoder/sample-programs/wiki/Z) | 1 | 1 | 0
+**Totals** | 130 | 555 | 24
