@@ -12,9 +12,9 @@ Language | Article(s) | Issue(s) | Test(s) | # of Snippets
 [Flix](/TheRenegadeCoder/sample-programs/tree/master/archive/f/flix) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+flix) |  | 1
 [Formality](/TheRenegadeCoder/sample-programs/tree/master/archive/f/formality) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+formality) |  | 1
 [Forth](/TheRenegadeCoder/sample-programs/tree/master/archive/f/forth) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+forth) |  | 1
-[Fortran](/TheRenegadeCoder/sample-programs/tree/master/archive/f/fortran) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+fortran) | [Here](/TheRenegadeCoder/sample-programs/tree/master/archive/f/fortran/testinfo.yml) | 3
+[Fortran](/TheRenegadeCoder/sample-programs/tree/master/archive/f/fortran) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+fortran) | [Here](/TheRenegadeCoder/sample-programs/tree/master/archive/f/fortran/testinfo.yml) | 4
 [Frege](/TheRenegadeCoder/sample-programs/tree/master/archive/f/frege) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+frege) |  | 1
-**Totals** |  |  |  | 14
+**Totals** |  |  |  | 15
 
 [Previous (E)](/TheRenegadeCoder/sample-programs/wiki/E) | [Next (G)](/TheRenegadeCoder/sample-programs/wiki/G)
 ----- | -----
