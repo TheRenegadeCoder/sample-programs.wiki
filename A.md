@@ -10,8 +10,9 @@ Language | Article(s) | Issue(s) | Test(s) | # of Snippets
 [Apex](/TheRenegadeCoder/sample-programs/tree/master/archive/a/apex) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+apex) |  | 2
 [Applescript](/TheRenegadeCoder/sample-programs/tree/master/archive/a/applescript) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+applescript) |  | 1
 [Arkscript](/TheRenegadeCoder/sample-programs/tree/master/archive/a/arkscript) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+arkscript) |  | 1
+[Astro](/TheRenegadeCoder/sample-programs/tree/master/archive/a/astro) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+astro) |  | 1
 [Autohotkey](/TheRenegadeCoder/sample-programs/tree/master/archive/a/autohotkey) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+autohotkey) |  | 1
-**Totals** |  |  |  | 9
+**Totals** |  |  |  | 10
 
 [Previous (Z)](/TheRenegadeCoder/sample-programs/wiki/Z) | [Next (B)](/TheRenegadeCoder/sample-programs/wiki/B)
 ----- | -----
