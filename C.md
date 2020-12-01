@@ -14,7 +14,8 @@ Language | Article(s) | Issue(s) | Test(s) | # of Snippets
 [Cobol](/TheRenegadeCoder/sample-programs/tree/master/archive/c/cobol) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+cobol) |  | 1
 [Coffeescript](/TheRenegadeCoder/sample-programs/tree/master/archive/c/coffeescript) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+coffeescript) | [Here](/TheRenegadeCoder/sample-programs/tree/master/archive/c/coffeescript/testinfo.yml) | 7
 [Crystal](/TheRenegadeCoder/sample-programs/tree/master/archive/c/crystal) | [Here](https://sample-programs.therenegadecoder.com/languages/crystal) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+crystal) |  | 3
-**Totals** |  |  |  | 90
+[Cyclone](/TheRenegadeCoder/sample-programs/tree/master/archive/c/cyclone) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+cyclone) |  | 1
+**Totals** |  |  |  | 91
 
 [Previous (B)](/TheRenegadeCoder/sample-programs/wiki/B) | [Next (D)](/TheRenegadeCoder/sample-programs/wiki/D)
 ----- | -----
