@@ -11,9 +11,10 @@ Language | Article(s) | Issue(s) | Test(s) | # of Snippets
 [Google-apps-script](/TheRenegadeCoder/sample-programs/tree/master/archive/g/google-apps-script) | [Here](https://sample-programs.therenegadecoder.com/languages/google-apps-script) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+google+apps+script) |  | 1
 [Gosu](/TheRenegadeCoder/sample-programs/tree/master/archive/g/gosu) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+gosu) |  | 1
 [Grain](/TheRenegadeCoder/sample-programs/tree/master/archive/g/grain) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+grain) | [Here](/TheRenegadeCoder/sample-programs/tree/master/archive/g/grain/testinfo.yml) | 1
+[Granule](/TheRenegadeCoder/sample-programs/tree/master/archive/g/granule) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+granule) |  | 1
 [Gravity](/TheRenegadeCoder/sample-programs/tree/master/archive/g/gravity) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+gravity) |  | 1
 [Groovy](/TheRenegadeCoder/sample-programs/tree/master/archive/g/groovy) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+groovy) |  | 8
-**Totals** |  |  |  | 38
+**Totals** |  |  |  | 39
 
 [Previous (F)](/TheRenegadeCoder/sample-programs/wiki/F) | [Next (H)](/TheRenegadeCoder/sample-programs/wiki/H)
 ----- | -----
