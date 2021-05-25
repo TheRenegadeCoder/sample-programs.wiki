@@ -13,7 +13,7 @@ Collection | # of Languages | # of Snippets | # of Tests
 [K](/TheRenegadeCoder/sample-programs/wiki/K) | 3 | 21 | 1
 [L](/TheRenegadeCoder/sample-programs/wiki/L) | 10 | 32 | 2
 [M](/TheRenegadeCoder/sample-programs/wiki/M) | 7 | 19 | 0
-[N](/TheRenegadeCoder/sample-programs/wiki/N) | 3 | 6 | 1
+[N](/TheRenegadeCoder/sample-programs/wiki/N) | 4 | 7 | 1
 [O](/TheRenegadeCoder/sample-programs/wiki/O) | 7 | 16 | 0
 [P](/TheRenegadeCoder/sample-programs/wiki/P) | 15 | 85 | 4
 [Q](/TheRenegadeCoder/sample-programs/wiki/Q) | 1 | 2 | 0
@@ -23,4 +23,4 @@ Collection | # of Languages | # of Snippets | # of Tests
 [V](/TheRenegadeCoder/sample-programs/wiki/V) | 4 | 10 | 0
 [W](/TheRenegadeCoder/sample-programs/wiki/W) | 4 | 4 | 0
 [Z](/TheRenegadeCoder/sample-programs/wiki/Z) | 1 | 1 | 0
-**Totals** | 160 | 603 | 30
+**Totals** | 161 | 604 | 30
