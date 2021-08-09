@@ -1,13 +1,11 @@
-The following table contains all the existing languages
-                    in the repository that start with the letter H:
+The following table contains all the existing languages in the repository that start with the letter H:
 
-Language | Article(s) | Issue(s) | Test(s) | # of Snippets
------ | ----- | ----- | ----- | -----
-[Hack](/TheRenegadeCoder/sample-programs/tree/master/archive/h/hack) | [Here](https://sample-programs.therenegadecoder.com/languages/hack) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+hack) |  | 1
-[Haskell](/TheRenegadeCoder/sample-programs/tree/master/archive/h/haskell) | [Here](https://sample-programs.therenegadecoder.com/languages/haskell) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+haskell) | [Here](/TheRenegadeCoder/sample-programs/tree/master/archive/h/haskell/testinfo.yml) | 21
-[Hobbes](/TheRenegadeCoder/sample-programs/tree/master/archive/h/hobbes) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+hobbes) |  | 1
-[Huginn](/TheRenegadeCoder/sample-programs/tree/master/archive/h/huginn) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+huginn) |  | 1
-**Totals** |  |  |  | 24
+| Language                                                                 | Article(s)                                                             | Issue(s)                                                                                       | Test(s)                                                                                              | # of Snippets |
+| ------------------------------------------------------------------------ | ---------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ------------- |
+| [Hack](/TheRenegadeCoder/sample-programs/tree/main/archive/h/Hack)       | [Here](https://sample-programs.therenegadecoder.com/languages/hack)    | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+Hack)    |                                                                                                      | 1             |
+| [Haskell](/TheRenegadeCoder/sample-programs/tree/main/archive/h/Haskell) | [Here](https://sample-programs.therenegadecoder.com/languages/haskell) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+Haskell) | [Here](https://github.com/TheRenegadeCoder/sample-programs/blob/main/archive/h/haskell/testinfo.yml) | 21            |
+| [Hobbes](/TheRenegadeCoder/sample-programs/tree/main/archive/h/Hobbes)   |                                                                        | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+Hobbes)  |                                                                                                      | 1             |
+| [Huginn](/TheRenegadeCoder/sample-programs/tree/main/archive/h/Huginn)   |                                                                        | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+Huginn)  |                                                                                                      | 1             |
+| **Totals**                                                               |                                                                        |                                                                                                |                                                                                                      | 24            |
 
-[Previous (G)](/TheRenegadeCoder/sample-programs/wiki/G) | [Next (I)](/TheRenegadeCoder/sample-programs/wiki/I)
------ | -----
+< [Previous (G)](/TheRenegadeCoder/sample-programs/wiki/G) | [Next (I)](/TheRenegadeCoder/sample-programs/wiki/I) >

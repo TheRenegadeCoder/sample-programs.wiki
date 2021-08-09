@@ -1,13 +1,11 @@
-The following table contains all the existing languages
-                    in the repository that start with the letter N:
+The following table contains all the existing languages in the repository that start with the letter N:
 
-Language | Article(s) | Issue(s) | Test(s) | # of Snippets
------ | ----- | ----- | ----- | -----
-[Never](/TheRenegadeCoder/sample-programs/tree/master/archive/n/never) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+never) |  | 2
-[Nice](/TheRenegadeCoder/sample-programs/tree/master/archive/n/nice) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+nice) |  | 1
-[Nim](/TheRenegadeCoder/sample-programs/tree/master/archive/n/nim) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+nim) | [Here](/TheRenegadeCoder/sample-programs/tree/master/archive/n/nim/testinfo.yml) | 3
-[Nit](/TheRenegadeCoder/sample-programs/tree/master/archive/n/nit) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+nit) |  | 1
-**Totals** |  |  |  | 7
+| Language                                                             | Article(s) | Issue(s)                                                                                     | Test(s)                                                                                          | # of Snippets |
+| -------------------------------------------------------------------- | ---------- | -------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ | ------------- |
+| [Never](/TheRenegadeCoder/sample-programs/tree/main/archive/n/Never) |            | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+Never) |                                                                                                  | 2             |
+| [Nice](/TheRenegadeCoder/sample-programs/tree/main/archive/n/Nice)   |            | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+Nice)  |                                                                                                  | 1             |
+| [Nim](/TheRenegadeCoder/sample-programs/tree/main/archive/n/Nim)     |            | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+Nim)   | [Here](https://github.com/TheRenegadeCoder/sample-programs/blob/main/archive/n/nim/testinfo.yml) | 3             |
+| [Nit](/TheRenegadeCoder/sample-programs/tree/main/archive/n/Nit)     |            | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+Nit)   |                                                                                                  | 1             |
+| **Totals**                                                           |            |                                                                                              |                                                                                                  | 7             |
 
-[Previous (M)](/TheRenegadeCoder/sample-programs/wiki/M) | [Next (O)](/TheRenegadeCoder/sample-programs/wiki/O)
------ | -----
+< [Previous (M)](/TheRenegadeCoder/sample-programs/wiki/M) | [Next (O)](/TheRenegadeCoder/sample-programs/wiki/O) >

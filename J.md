@@ -1,13 +1,11 @@
-The following table contains all the existing languages
-                    in the repository that start with the letter J:
+The following table contains all the existing languages in the repository that start with the letter J:
 
-Language | Article(s) | Issue(s) | Test(s) | # of Snippets
------ | ----- | ----- | ----- | -----
-[Janet](/TheRenegadeCoder/sample-programs/tree/master/archive/j/janet) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+janet) |  | 1
-[Java](/TheRenegadeCoder/sample-programs/tree/master/archive/j/java) | [Here](https://sample-programs.therenegadecoder.com/languages/java) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+java) | [Here](/TheRenegadeCoder/sample-programs/tree/master/archive/j/java/testinfo.yml) | 23
-[Javascript](/TheRenegadeCoder/sample-programs/tree/master/archive/j/javascript) |  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+javascript) | [Here](/TheRenegadeCoder/sample-programs/tree/master/archive/j/javascript/testinfo.yml) | 27
-[Julia](/TheRenegadeCoder/sample-programs/tree/master/archive/j/julia) | [Here](https://sample-programs.therenegadecoder.com/languages/julia) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+julia) | [Here](/TheRenegadeCoder/sample-programs/tree/master/archive/j/julia/testinfo.yml) | 7
-**Totals** |  |  |  | 58
+| Language                                                                       | Article(s)                                                           | Issue(s)                                                                                          | Test(s)                                                                                                 | # of Snippets |
+| ------------------------------------------------------------------------------ | -------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ------------- |
+| [Janet](/TheRenegadeCoder/sample-programs/tree/main/archive/j/Janet)           |                                                                      | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+Janet)      |                                                                                                         | 1             |
+| [Java](/TheRenegadeCoder/sample-programs/tree/main/archive/j/Java)             | [Here](https://sample-programs.therenegadecoder.com/languages/java)  | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+Java)       | [Here](https://github.com/TheRenegadeCoder/sample-programs/blob/main/archive/j/java/testinfo.yml)       | 23            |
+| [Javascript](/TheRenegadeCoder/sample-programs/tree/main/archive/j/Javascript) |                                                                      | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+Javascript) | [Here](https://github.com/TheRenegadeCoder/sample-programs/blob/main/archive/j/javascript/testinfo.yml) | 27            |
+| [Julia](/TheRenegadeCoder/sample-programs/tree/main/archive/j/Julia)           | [Here](https://sample-programs.therenegadecoder.com/languages/julia) | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+Julia)      | [Here](https://github.com/TheRenegadeCoder/sample-programs/blob/main/archive/j/julia/testinfo.yml)      | 7             |
+| **Totals**                                                                     |                                                                      |                                                                                                   |                                                                                                         | 58            |
 
-[Previous (I)](/TheRenegadeCoder/sample-programs/wiki/I) | [Next (K)](/TheRenegadeCoder/sample-programs/wiki/K)
------ | -----
+< [Previous (I)](/TheRenegadeCoder/sample-programs/wiki/I) | [Next (K)](/TheRenegadeCoder/sample-programs/wiki/K) >
