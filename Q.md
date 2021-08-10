@@ -2,7 +2,7 @@ The following table contains all the existing languages in the repository that s
 
 | Language                                                             | Article(s) | Issue(s)                                                                                     | Test(s) | # of Snippets |
 | -------------------------------------------------------------------- | ---------- | -------------------------------------------------------------------------------------------- | ------- | ------------- |
-| [Quack](/TheRenegadeCoder/sample-programs/tree/main/archive/q/Quack) |            | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+Quack) |         | 2             |
+| [Quack](/TheRenegadeCoder/sample-programs/tree/main/archive/q/quack) |            | [Here](/TheRenegadeCoder/sample-programs/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+quack) |         | 2             |
 | **Totals**                                                           |            |                                                                                              |         | 2             |
 
 < [Previous (P)](/TheRenegadeCoder/sample-programs/wiki/P) | [Next (R)](/TheRenegadeCoder/sample-programs/wiki/R) >
