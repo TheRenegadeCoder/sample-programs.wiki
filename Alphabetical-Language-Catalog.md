@@ -18,9 +18,9 @@
 | [P](/TheRenegadeCoder/sample-programs/wiki/P) | 15             | 85            | 4          |
 | [Q](/TheRenegadeCoder/sample-programs/wiki/Q) | 1              | 2             | 0          |
 | [R](/TheRenegadeCoder/sample-programs/wiki/R) | 8              | 43            | 3          |
-| [S](/TheRenegadeCoder/sample-programs/wiki/S) | 10             | 29            | 2          |
+| [S](/TheRenegadeCoder/sample-programs/wiki/S) | 10             | 28            | 3          |
 | [T](/TheRenegadeCoder/sample-programs/wiki/T) | 5              | 14            | 0          |
 | [V](/TheRenegadeCoder/sample-programs/wiki/V) | 4              | 10            | 0          |
 | [W](/TheRenegadeCoder/sample-programs/wiki/W) | 4              | 4             | 0          |
 | [Z](/TheRenegadeCoder/sample-programs/wiki/Z) | 1              | 1             | 0          |
-| **Totals**                                    | 161            | 603           | 32         |
+| **Totals**                                    | 161            | 602           | 33         |
